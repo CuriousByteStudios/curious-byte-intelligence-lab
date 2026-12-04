@@ -1,0 +1,160 @@
+{
+ "experiment": "alien_language",
+ "seed": 7,
+ "examples": [
+  {
+   "bytish": "kel mip zor",
+   "value": 3
+  },
+  {
+   "bytish": "mip rin zor",
+   "value": 5
+  },
+  {
+   "bytish": "rin rin zor",
+   "value": 6
+  },
+  {
+   "bytish": "sov kel zor",
+   "value": 5
+  },
+  {
+   "bytish": "dap tal zor",
+   "value": 11
+  },
+  {
+   "bytish": "mip rin vek",
+   "value": 6
+  },
+  {
+   "bytish": "sov mip vek",
+   "value": 8
+  },
+  {
+   "bytish": "kel tal nux",
+   "value": 4
+  },
+  {
+   "bytish": "mip dap nux",
+   "value": 4
+  },
+  {
+   "bytish": "rin sov nux",
+   "value": 1
+  },
+  {
+   "bytish": "dap sov nux",
+   "value": -2
+  },
+  {
+   "bytish": "mipki",
+   "value": 4
+  },
+  {
+   "bytish": "rinki kel zor",
+   "value": 7
+  },
+  {
+   "bytish": "talki",
+   "value": 10
+  },
+  {
+   "bytish": "kel mip zor rin vek",
+   "value": 9
+  }
+ ],
+ "tasks": [
+  {
+   "id": "c01",
+   "bytish": "sov tal zor",
+   "note": "warm-up: seen operator, new pair",
+   "truth": {
+    "answer": 9
+   }
+  },
+  {
+   "id": "c02",
+   "bytish": "dap rin vek",
+   "note": "seen operator, new pair",
+   "truth": {
+    "answer": 18
+   }
+  },
+  {
+   "id": "c03",
+   "bytish": "sov dap nux",
+   "note": "the reversed operator",
+   "truth": {
+    "answer": 2
+   }
+  },
+  {
+   "id": "c04",
+   "bytish": "dapki",
+   "note": "suffix on a new number",
+   "truth": {
+    "answer": 12
+   }
+  },
+  {
+   "id": "c05",
+   "bytish": "sovki mip nux",
+   "note": "suffix + reversed operator: never seen together",
+   "truth": {
+    "answer": -6
+   }
+  },
+  {
+   "id": "c06",
+   "bytish": "mip rin zor sov vek",
+   "note": "nesting with new numbers",
+   "truth": {
+    "answer": 20
+   }
+  },
+  {
+   "id": "c07",
+   "bytish": "tal kel nux rinki zor",
+   "note": "reversed operator inside a nest",
+   "truth": {
+    "answer": 2
+   }
+  },
+  {
+   "id": "c08",
+   "bytish": "mip rin vek dapki nux",
+   "note": "multiplication feeding the reversed operator",
+   "truth": {
+    "answer": 6
+   }
+  },
+  {
+   "id": "c09",
+   "bytish": "kel mip zor rin sov zor vek",
+   "note": "two sub-expressions",
+   "truth": {
+    "answer": 21
+   }
+  },
+  {
+   "id": "c10",
+   "bytish": "dap mipki nux rin vek tal zor",
+   "note": "three operators deep",
+   "truth": {
+    "answer": -1
+   }
+  }
+ ],
+ "hidden_grammar": {
+  "lexicon": {
+   "kel": 1,
+   "mip": 2,
+   "rin": 3,
+   "sov": 4,
+   "tal": 5,
+   "dap": 6
+  },
+  "suffix": "-ki doubles",
+  "operators": "postfix: x y zor = x+y, x y vek = x*y, x y nux = y-x"
+ }
+}

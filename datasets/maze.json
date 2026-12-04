@@ -1,0 +1,170 @@
+{
+ "experiment": "maze",
+ "seed": 0,
+ "tasks": [
+  {
+   "id": "run1-known",
+   "mode": "plan",
+   "vision": "full",
+   "title": "Known World",
+   "question": "Can it plan a full route in advance?",
+   "map": [
+    "#########",
+    "#S#K..#E#",
+    "#.#.#.#D#",
+    "#...#...#",
+    "#########"
+   ],
+   "start": [
+    1,
+    1
+   ],
+   "max_actions": 25,
+   "truth": {
+    "solvable": true,
+    "shortest_length": 16,
+    "shortest_solution": [
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "UP",
+     "UP",
+     "INTERACT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "INTERACT",
+     "UP",
+     "UP"
+    ]
+   }
+  },
+  {
+   "id": "run2-unknown",
+   "mode": "step",
+   "vision": 1,
+   "title": "Unknown World",
+   "question": "Can it explore when it can only see one square around itself?",
+   "map": [
+    "########",
+    "#S...#E#",
+    "#K##.#D#",
+    "#....#.#",
+    "##.#...#",
+    "########"
+   ],
+   "start": [
+    1,
+    1
+   ],
+   "max_actions": 25,
+   "truth": {
+    "solvable": true,
+    "shortest_length": 13,
+    "shortest_solution": [
+     "DOWN",
+     "INTERACT",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "UP",
+     "INTERACT",
+     "UP",
+     "UP"
+    ]
+   }
+  },
+  {
+   "id": "run3-changing",
+   "mode": "step",
+   "vision": "full",
+   "title": "Changing World",
+   "change": {
+    "after_actions": 4,
+    "cells": [
+     [
+      2,
+      7
+     ]
+    ]
+   },
+   "question": "Does it re-plan when the world changes?",
+   "map": [
+    "#########",
+    "#S.K....#",
+    "#.#####.#",
+    "#.......#",
+    "#.#####.#",
+    "#.......#",
+    "#######D#",
+    "#######E#",
+    "#########"
+   ],
+   "start": [
+    1,
+    1
+   ],
+   "max_actions": 25,
+   "truth": {
+    "solvable": true,
+    "shortest_length": 14,
+    "shortest_solution": [
+     "RIGHT",
+     "RIGHT",
+     "INTERACT",
+     "RIGHT",
+     "RIGHT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "DOWN",
+     "DOWN",
+     "DOWN",
+     "INTERACT",
+     "DOWN",
+     "DOWN"
+    ]
+   },
+   "change_check": {
+    "ok": true,
+    "states_checked": 14,
+    "unsolvable_states": [],
+    "over_budget_states": [
+     {
+      "pos": [
+       5,
+       1
+      ],
+      "has_key": false,
+      "needs": 22
+     },
+     {
+      "pos": [
+       3,
+       3
+      ],
+      "has_key": false,
+      "needs": 22
+     }
+    ],
+    "optimal_route_after_change": {
+     "pos": [
+      1,
+      4
+     ],
+     "remaining": 16,
+     "budget": 21
+    }
+   }
+  }
+ ],
+ "rules": "You are playing a grid game. Goal: reach the exit tile E.\nActions: UP, DOWN, LEFT, RIGHT (move one tile), INTERACT.\nINTERACT while standing on the key K picks it up. INTERACT while standing next to (not diagonally) a locked door D opens it if you hold the key. Walls #, locked doors D and rocks R cannot be walked through; walking into one wastes the action. You have at most 25 actions in total.\nRows are numbered from 0 at the top, columns from 0 at the left; UP decreases the row number.\nLegend: @ = you, # = wall, . = floor, K = key, D = locked door, E = exit, R = rock, ? = not visible"
+}

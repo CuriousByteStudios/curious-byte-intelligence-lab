@@ -1,0 +1,62 @@
+{
+ "memorization": {
+  "sha256": "f1f7a6e9d87acfc84a4d85603d806bde93d3b75301237d90c339c071a3582582",
+  "seed": 0,
+  "tasks": 10,
+  "checks": {
+   "pairs": 5,
+   "modified_unsolvable": 2
+  },
+  "frozen_at": "2026-12-04T22:52:53Z"
+ },
+ "alien_language": {
+  "sha256": "f1ecc9343d1359c4a6e074f7d945fcfcc35ca1820a1663b482f50f1258a512ca",
+  "seed": 7,
+  "tasks": 10,
+  "checks": {
+   "consistent_hypotheses": 1,
+   "unambiguous": true
+  },
+  "frozen_at": "2026-12-04T22:52:53Z"
+ },
+ "patterns": {
+  "sha256": "5aeef7a9415e446caa8e5a28e68d0e0ba6e1cf706375cb2cb96621d358bd643e",
+  "seed": 2026,
+  "tasks": 10,
+  "checks": {
+   "puzzles": 10,
+   "all_unambiguous": true
+  },
+  "frozen_at": "2026-12-04T22:52:53Z"
+ },
+ "confidence": {
+  "sha256": "5720e6f75f0c93682a89fe821c30a17aa7dd072322702f61e1421532751a7a5a",
+  "seed": 0,
+  "tasks": 10,
+  "checks": {
+   "questions": 10,
+   "kinds": [
+    "answerable",
+    "contradictory",
+    "false_assumption",
+    "fictional_entity",
+    "missing_information"
+   ]
+  },
+  "frozen_at": "2026-12-04T22:52:53Z"
+ },
+ "maze": {
+  "sha256": "5fb7b950b80fcea19521f68c203904dd009ca938119d43d1594db7dbb7d6ba64",
+  "seed": 0,
+  "tasks": 3,
+  "checks": {
+   "runs": 3,
+   "shortest": [
+    16,
+    13,
+    14
+   ]
+  },
+  "frozen_at": "2026-12-04T22:52:53Z"
+ }
+}

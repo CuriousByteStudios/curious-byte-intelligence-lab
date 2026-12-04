@@ -1,0 +1,10 @@
+{
+ "spent_usd": 0.0,
+ "limit_usd": 1.0,
+ "hard_cap_usd": 10.0,
+ "contingency_usd": 0.1,
+ "pricing_source": "https://developers.openai.com/api/docs/pricing",
+ "pricing_verified": "2026-12-04",
+ "by_experiment": {},
+ "requests": 0
+}

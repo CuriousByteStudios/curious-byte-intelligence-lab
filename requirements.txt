@@ -1,0 +1,5 @@
+# Research engine (local only — never deployed). Python 3.9+.
+openai>=2.0,<3          # official OpenAI SDK (Responses API)
+# Tests, screenshots and screen recordings
+playwright>=1.40        # then: python3 -m playwright install chromium
+# The public website (public/) has NO dependencies: plain HTML/CSS/JS.

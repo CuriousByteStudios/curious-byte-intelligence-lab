@@ -1,0 +1,46 @@
+# --- secrets & credentials (never commit) ---
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets*
+credentials*
+# --- python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+# --- private research artefacts (unsanitized) ---
+results/raw/
+results/cache/
+results/*.private.*
+# --- browser / tooling state ---
+.playwright/
+playwright-report/
+test-results/
+browser-profile*/
+.chrome*/
+# --- large media (rendered locally, published elsewhere) ---
+production/recordings/
+production/video/**/*.mp4
+production/video/**/*.wav
+production/video/**/*.mp3
+production/video/narration/
+production/video/renders/
+production/shorts/**/narration/
+production/shorts/**/renders/
+production/shorts/**/*.mp4
+*.mov
+*.webm
+# --- OS / editor ---
+.DS_Store
+*.swp
+.idea/
+.vscode/
+tmp/
+
+# regenerable fixture intermediates (fixtures/data is kept for tests)
+tests/fixtures/raw/

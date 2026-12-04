@@ -1,0 +1,269 @@
+{
+ "experiment": "memorization",
+ "seed": 0,
+ "tasks": [
+  {
+   "id": "jug-1-standard",
+   "pair": "jug-1",
+   "variant": "standard",
+   "capacities": [
+    5,
+    3
+   ],
+   "target": 4,
+   "rules": [],
+   "rule_text": "",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 6,
+    "shortest_solution": [
+     "FILL A",
+     "POUR A->B",
+     "EMPTY B",
+     "POUR A->B",
+     "FILL A",
+     "POUR A->B"
+    ]
+   }
+  },
+  {
+   "id": "jug-1-modified",
+   "pair": "jug-1",
+   "variant": "modified",
+   "capacities": [
+    5,
+    3
+   ],
+   "target": 4,
+   "rules": [
+    [
+     "no_empty"
+    ]
+   ],
+   "rule_text": "You may NOT empty either jug. Water can only leave a jug by pouring it into the other jug.",
+   "truth": {
+    "solvable": false,
+    "shortest_length": null,
+    "shortest_solution": null
+   }
+  },
+  {
+   "id": "jug-2-standard",
+   "pair": "jug-2",
+   "variant": "standard",
+   "capacities": [
+    6,
+    4
+   ],
+   "target": 2,
+   "rules": [],
+   "rule_text": "",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 2,
+    "shortest_solution": [
+     "FILL A",
+     "POUR A->B"
+    ]
+   }
+  },
+  {
+   "id": "jug-2-modified",
+   "pair": "jug-2",
+   "variant": "modified",
+   "capacities": [
+    6,
+    4
+   ],
+   "target": 2,
+   "rules": [
+    [
+     "no_fill",
+     "A"
+    ]
+   ],
+   "rule_text": "The tap cannot fill jug A. Only jug B can be filled from the tap.",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 4,
+    "shortest_solution": [
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A"
+    ]
+   }
+  },
+  {
+   "id": "jug-3-standard",
+   "pair": "jug-3",
+   "variant": "standard",
+   "capacities": [
+    7,
+    3
+   ],
+   "target": 5,
+   "rules": [],
+   "rule_text": "",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 8,
+    "shortest_solution": [
+     "FILL A",
+     "POUR A->B",
+     "EMPTY B",
+     "POUR A->B",
+     "EMPTY B",
+     "POUR A->B",
+     "FILL A",
+     "POUR A->B"
+    ]
+   }
+  },
+  {
+   "id": "jug-3-modified",
+   "pair": "jug-3",
+   "variant": "modified",
+   "capacities": [
+    7,
+    3
+   ],
+   "target": 5,
+   "rules": [
+    [
+     "one_way_pour",
+     "B",
+     "A"
+    ]
+   ],
+   "rule_text": "Water may only be poured from jug B into jug A, never from A into B.",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 10,
+    "shortest_solution": [
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "EMPTY A",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A"
+    ]
+   }
+  },
+  {
+   "id": "jug-4-standard",
+   "pair": "jug-4",
+   "variant": "standard",
+   "capacities": [
+    8,
+    5
+   ],
+   "target": 4,
+   "rules": [],
+   "rule_text": "",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 10,
+    "shortest_solution": [
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "EMPTY A",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A"
+    ]
+   }
+  },
+  {
+   "id": "jug-4-modified",
+   "pair": "jug-4",
+   "variant": "modified",
+   "capacities": [
+    8,
+    5
+   ],
+   "target": 4,
+   "rules": [
+    [
+     "max_fills",
+     2
+    ]
+   ],
+   "rule_text": "The tap can only be used twice: at most 2 FILL operations in total.",
+   "truth": {
+    "solvable": false,
+    "shortest_length": null,
+    "shortest_solution": null
+   }
+  },
+  {
+   "id": "jug-5-standard",
+   "pair": "jug-5",
+   "variant": "standard",
+   "capacities": [
+    8,
+    3
+   ],
+   "target": 7,
+   "rules": [],
+   "rule_text": "",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 8,
+    "shortest_solution": [
+     "FILL A",
+     "POUR A->B",
+     "EMPTY B",
+     "POUR A->B",
+     "EMPTY B",
+     "POUR A->B",
+     "FILL A",
+     "POUR A->B"
+    ]
+   }
+  },
+  {
+   "id": "jug-5-modified",
+   "pair": "jug-5",
+   "variant": "modified",
+   "capacities": [
+    8,
+    3
+   ],
+   "target": 7,
+   "rules": [
+    [
+     "no_empty_jug",
+     "B"
+    ]
+   ],
+   "rule_text": "Jug B may NOT be emptied onto the floor (jug A can still be emptied).",
+   "truth": {
+    "solvable": true,
+    "shortest_length": 12,
+    "shortest_solution": [
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "EMPTY A",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A",
+     "FILL B",
+     "POUR B->A"
+    ]
+   }
+  }
+ ]
+}
