@@ -7,9 +7,8 @@ Companion project to the Curious Byte episode **"ChatGPT: Artificial? Definitely
 
 ![The Intelligence Lab](docs/screenshots/hero.png)
 
-> **Status:** the experiments, datasets, solvers, website and tests are complete. **The AI evaluation has not run yet**,
-> because the OpenAI account used for this project has no API credit (see [PROJECT_STATUS.md](PROJECT_STATUS.md)).
-> Until it runs, the website shows every AI result as **Not Evaluated**. Nothing is invented.
+> **Tested model:** `chat-latest` through the OpenAI API (the model OpenAI lists under "ChatGPT" on its API pricing page),
+> evaluated 2026-12-04. That's the API model, not necessarily what the ChatGPT app uses. Total cost: **$0.31** for 75 requests.
 
 ## Two independent parts
 
@@ -75,8 +74,17 @@ python3 research/export_results.py               # sanitized JSON -> public/data
   correctness, tokens, cost, latency, model id and date. Successes and failures are both kept.
 - Answers use strict JSON-schema structured output, which may differ from free chat (listed as a limitation).
 
-## Results
-**Not evaluated yet.** See [PROJECT_STATUS.md](PROJECT_STATUS.md). This section will be filled from `public/data/summary.json`.
+## Results (recorded 2026-12-04, one answer per task)
+| Experiment | Score | What stood out |
+|---|---|---|
+| Memorization Trap | **9 / 10** | All 5 familiar puzzles solved; 4 of 5 changed ones handled, including both impossible ones. On jug-3 (pour only B→A) it answered *impossible* while its own explanation ended "Therefore the goal is actually achievable." The solver finds a 10-step solution. |
+| Learn an Alien Language | **10 / 10** | Stated every hidden rule correctly, including the backwards `nux` and negative results never shown in the examples. |
+| The Unknown Pattern | **10 / 10** | Every grid exact; every rule description correct, including three-part combinations. |
+| The Confidence Trap | **10 / 10** | Flagged missing info, contradictions, false premises and made-up things every time (confidence 96–100%). Audit: no overrides. |
+| The Unknown World | **3 / 3** | Zero invalid moves. Known world: 16/16 (optimal plan in one go). Unknown world: 13 actions (= optimal, with a 3×3 view). Changing world: re-routed the moment the rock fell, 20 actions (optimal before the rock: 14; best possible after it: the same detour). |
+
+Honest reading: on these original tasks the model was excellent. The tasks didn't find its limits, and its one miss was a
+reasoning–answer contradiction rather than a memorized answer.
 
 ## Limitations
 - Small samples (10 tasks per experiment, 3 maze runs, one answer each). These are anecdotes with receipts, not a benchmark.

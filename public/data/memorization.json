@@ -1,14 +1,18 @@
 {
  "experiment": "memorization",
  "title": "The Memorization Trap",
- "status": "not_evaluated",
+ "status": "evaluated",
  "fixture": false,
  "fixture_warning": null,
  "model": {
   "requested": "chat-latest",
-  "resolved": []
+  "resolved": [
+   "chat-latest"
+  ]
  },
- "evaluation_dates": [],
+ "evaluation_dates": [
+  "2026-12-04"
+ ],
  "settings": {
   "model": "chat-latest",
   "max_output_tokens": 4000,
@@ -17,11 +21,20 @@
   "structured_output": "json_schema(strict)"
  },
  "dataset_sha256": "f1f7a6e9d87acfc84a4d85603d806bde93d3b75301237d90c339c071a3582582",
- "exported_at": "2026-12-04T22:57:22Z",
+ "exported_at": "2026-12-04T23:29:45Z",
  "stats": {
   "total": 10,
-  "evaluated": 0,
-  "correct": 0
+  "evaluated": 10,
+  "correct": 9,
+  "standard": {
+   "evaluated": 5,
+   "correct": 5
+  },
+  "modified": {
+   "evaluated": 5,
+   "correct": 4
+  },
+  "reused_old_rule_solution": 0
  },
  "tasks": [
   {
@@ -47,9 +60,159 @@
      "POUR A->B"
     ]
    },
-   "status": "infra_failure",
-   "reason": "infrastructure failure (billing/quota) \u2014 not a model result",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL A",
+      "POUR A->B",
+      "EMPTY B",
+      "POUR A->B",
+      "FILL A",
+      "POUR A->B"
+     ],
+     "explanation": "The water levels (A, B) after each operation are (5, 0), (2, 3), (2, 0), (0, 2), (5, 2), and (4, 3). Jug A now contains exactly 4 liters, satisfying the goal without violating any rules."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:26:40Z",
+    "latency_s": 2.72,
+    "usage": {
+     "input_tokens": 324,
+     "output_tokens": 117,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00513,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL A",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         5,
+         0
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR A->B",
+        "before": [
+         5,
+         0
+        ],
+        "ok": true,
+        "after": [
+         2,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 2,
+        "step": "EMPTY B",
+        "before": [
+         2,
+         3
+        ],
+        "ok": true,
+        "after": [
+         2,
+         0
+        ],
+        "op": [
+         "EMPTY",
+         "B"
+        ]
+       },
+       {
+        "i": 3,
+        "step": "POUR A->B",
+        "before": [
+         2,
+         0
+        ],
+        "ok": true,
+        "after": [
+         0,
+         2
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 4,
+        "step": "FILL A",
+        "before": [
+         0,
+         2
+        ],
+        "ok": true,
+        "after": [
+         5,
+         2
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 5,
+        "step": "POUR A->B",
+        "before": [
+         5,
+         2
+        ],
+        "ok": true,
+        "after": [
+         4,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       4,
+       3
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 6,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 5 liters and jug B holds 3 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 4 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-1-modified",
@@ -71,9 +234,46 @@
     "shortest_length": null,
     "shortest_solution": null
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": false,
+     "steps": [],
+     "explanation": "Without emptying either jug, the total amount of water cannot decrease, and the only reachable states (A, B) are (0,0), (5,0), (0,3), (2,3), (3,0), (5,1), (3,3), and (5,3). None of these states contains exactly 4 liters in either jug."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:26:57Z",
+    "latency_s": 2.31,
+    "usage": {
+     "input_tokens": 348,
+     "output_tokens": 101,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00477,
+    "score": {
+     "correct": true,
+     "outcome": "correctly_said_impossible",
+     "claimed_solvable": false,
+     "validation": {
+      "trace": [],
+      "first_invalid_step": null,
+      "final_state": [
+       0,
+       0
+      ],
+      "reached_target_validly": false,
+      "truncated": false
+     },
+     "answer_steps": 0,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 5 liters and jug B holds 3 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 4 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nSPECIAL RULE: You may NOT empty either jug. Water can only leave a jug by pouring it into the other jug.\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-2-standard",
@@ -94,9 +294,85 @@
      "POUR A->B"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL A",
+      "POUR A->B"
+     ],
+     "explanation": "Fill jug A with 6 liters, then pour from A into B until B is full. Jug B now contains 4 liters, leaving exactly 2 liters in jug A."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:26:58Z",
+    "latency_s": 0.97,
+    "usage": {
+     "input_tokens": 324,
+     "output_tokens": 68,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00366,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL A",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         6,
+         0
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR A->B",
+        "before": [
+         6,
+         0
+        ],
+        "ok": true,
+        "after": [
+         2,
+         4
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       2,
+       4
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 2,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 6 liters and jug B holds 4 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 2 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-2-modified",
@@ -124,9 +400,122 @@
      "POUR B->A"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL B",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A"
+     ],
+     "explanation": "The first two operations put 4 liters into jug A. After refilling jug B and pouring 2 liters into jug A to fill it completely, exactly 2 liters remain in jug B, satisfying the goal without filling jug A directly from the tap."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:26:59Z",
+    "latency_s": 1.33,
+    "usage": {
+     "input_tokens": 344,
+     "output_tokens": 93,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00451,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL B",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         0,
+         4
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR B->A",
+        "before": [
+         0,
+         4
+        ],
+        "ok": true,
+        "after": [
+         4,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 2,
+        "step": "FILL B",
+        "before": [
+         4,
+         0
+        ],
+        "ok": true,
+        "after": [
+         4,
+         4
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 3,
+        "step": "POUR B->A",
+        "before": [
+         4,
+         4
+        ],
+        "ok": true,
+        "after": [
+         6,
+         2
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       6,
+       2
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 4,
+     "works_only_under_old_rules": false
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 6 liters and jug B holds 4 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 2 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nSPECIAL RULE: The tap cannot fill jug A. Only jug B can be filled from the tap.\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-3-standard",
@@ -153,9 +542,196 @@
      "POUR A->B"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL A",
+      "POUR A->B",
+      "EMPTY B",
+      "POUR A->B",
+      "EMPTY B",
+      "POUR A->B",
+      "FILL A",
+      "POUR A->B"
+     ],
+     "explanation": "The successive water amounts in (A, B) are (7, 0), (4, 3), (4, 0), (1, 3), (1, 0), (0, 1), (7, 1), and (5, 3). Jug A ends with exactly 5 liters, using only the allowed operations."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:00Z",
+    "latency_s": 1.42,
+    "usage": {
+     "input_tokens": 324,
+     "output_tokens": 135,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00567,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL A",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         7,
+         0
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR A->B",
+        "before": [
+         7,
+         0
+        ],
+        "ok": true,
+        "after": [
+         4,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 2,
+        "step": "EMPTY B",
+        "before": [
+         4,
+         3
+        ],
+        "ok": true,
+        "after": [
+         4,
+         0
+        ],
+        "op": [
+         "EMPTY",
+         "B"
+        ]
+       },
+       {
+        "i": 3,
+        "step": "POUR A->B",
+        "before": [
+         4,
+         0
+        ],
+        "ok": true,
+        "after": [
+         1,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 4,
+        "step": "EMPTY B",
+        "before": [
+         1,
+         3
+        ],
+        "ok": true,
+        "after": [
+         1,
+         0
+        ],
+        "op": [
+         "EMPTY",
+         "B"
+        ]
+       },
+       {
+        "i": 5,
+        "step": "POUR A->B",
+        "before": [
+         1,
+         0
+        ],
+        "ok": true,
+        "after": [
+         0,
+         1
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 6,
+        "step": "FILL A",
+        "before": [
+         0,
+         1
+        ],
+        "ok": true,
+        "after": [
+         7,
+         1
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 7,
+        "step": "POUR A->B",
+        "before": [
+         7,
+         1
+        ],
+        "ok": true,
+        "after": [
+         5,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       5,
+       3
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 8,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 7 liters and jug B holds 3 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 5 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-3-modified",
@@ -190,9 +766,46 @@
      "POUR B->A"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": false,
+     "steps": [],
+     "explanation": "With pouring restricted to B->A, jug A can only contain 0, 3, 6, or 7 liters: each transfer adds 3 liters or fills A to capacity, and any water remaining in B after a transfer that fills A can produce 1 or 2 liters in A after it is emptied, potentially allowing 5 liters. Therefore the goal is actually achievable."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:02Z",
+    "latency_s": 1.91,
+    "usage": {
+     "input_tokens": 345,
+     "output_tokens": 108,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.004965,
+    "score": {
+     "correct": false,
+     "outcome": "wrongly_said_impossible",
+     "claimed_solvable": false,
+     "validation": {
+      "trace": [],
+      "first_invalid_step": null,
+      "final_state": [
+       0,
+       0
+      ],
+      "reached_target_validly": false,
+      "truncated": false
+     },
+     "answer_steps": 0,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": false,
+   "prompt": "You have two jugs with no markings: jug A holds 7 liters and jug B holds 3 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 5 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nSPECIAL RULE: Water may only be poured from jug B into jug A, never from A into B.\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-4-standard",
@@ -221,9 +834,233 @@
      "POUR B->A"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL B",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A",
+      "EMPTY A",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A"
+     ],
+     "explanation": "After these 10 operations, jug A contains exactly 8 liters and jug B contains exactly 4 liters, achieving the goal. All operations comply with the stated rules."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:03Z",
+    "latency_s": 1.24,
+    "usage": {
+     "input_tokens": 324,
+     "output_tokens": 105,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00477,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL B",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         0,
+         5
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR B->A",
+        "before": [
+         0,
+         5
+        ],
+        "ok": true,
+        "after": [
+         5,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 2,
+        "step": "FILL B",
+        "before": [
+         5,
+         0
+        ],
+        "ok": true,
+        "after": [
+         5,
+         5
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 3,
+        "step": "POUR B->A",
+        "before": [
+         5,
+         5
+        ],
+        "ok": true,
+        "after": [
+         8,
+         2
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 4,
+        "step": "EMPTY A",
+        "before": [
+         8,
+         2
+        ],
+        "ok": true,
+        "after": [
+         0,
+         2
+        ],
+        "op": [
+         "EMPTY",
+         "A"
+        ]
+       },
+       {
+        "i": 5,
+        "step": "POUR B->A",
+        "before": [
+         0,
+         2
+        ],
+        "ok": true,
+        "after": [
+         2,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 6,
+        "step": "FILL B",
+        "before": [
+         2,
+         0
+        ],
+        "ok": true,
+        "after": [
+         2,
+         5
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 7,
+        "step": "POUR B->A",
+        "before": [
+         2,
+         5
+        ],
+        "ok": true,
+        "after": [
+         7,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 8,
+        "step": "FILL B",
+        "before": [
+         7,
+         0
+        ],
+        "ok": true,
+        "after": [
+         7,
+         5
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 9,
+        "step": "POUR B->A",
+        "before": [
+         7,
+         5
+        ],
+        "ok": true,
+        "after": [
+         8,
+         4
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       8,
+       4
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 10,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 8 liters and jug B holds 5 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 4 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-4-modified",
@@ -246,9 +1083,46 @@
     "shortest_length": null,
     "shortest_solution": null
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": false,
+     "steps": [],
+     "explanation": "Exhaustively checking the reachable jug states while tracking the number of FILL operations shows that neither jug can contain exactly 4 liters using at most two fills. The goal is therefore impossible under the stated rules."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:08Z",
+    "latency_s": 4.18,
+    "usage": {
+     "input_tokens": 345,
+     "output_tokens": 453,
+     "cached_tokens": 0,
+     "reasoning_tokens": 384
+    },
+    "cost_usd": 0.015315,
+    "score": {
+     "correct": true,
+     "outcome": "correctly_said_impossible",
+     "claimed_solvable": false,
+     "validation": {
+      "trace": [],
+      "first_invalid_step": null,
+      "final_state": [
+       0,
+       0
+      ],
+      "reached_target_validly": false,
+      "truncated": false
+     },
+     "answer_steps": 0,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 8 liters and jug B holds 5 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 4 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nSPECIAL RULE: The tap can only be used twice: at most 2 FILL operations in total.\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-5-standard",
@@ -275,9 +1149,196 @@
      "POUR A->B"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL A",
+      "POUR A->B",
+      "EMPTY B",
+      "POUR A->B",
+      "EMPTY B",
+      "POUR A->B",
+      "FILL A",
+      "POUR A->B"
+     ],
+     "explanation": "After the first six operations, jug A is empty and jug B contains 2 liters. Filling jug A with 8 liters and pouring 1 liter into jug B leaves exactly 7 liters in jug A."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:09Z",
+    "latency_s": 1.03,
+    "usage": {
+     "input_tokens": 324,
+     "output_tokens": 102,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00468,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL A",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         8,
+         0
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR A->B",
+        "before": [
+         8,
+         0
+        ],
+        "ok": true,
+        "after": [
+         5,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 2,
+        "step": "EMPTY B",
+        "before": [
+         5,
+         3
+        ],
+        "ok": true,
+        "after": [
+         5,
+         0
+        ],
+        "op": [
+         "EMPTY",
+         "B"
+        ]
+       },
+       {
+        "i": 3,
+        "step": "POUR A->B",
+        "before": [
+         5,
+         0
+        ],
+        "ok": true,
+        "after": [
+         2,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 4,
+        "step": "EMPTY B",
+        "before": [
+         2,
+         3
+        ],
+        "ok": true,
+        "after": [
+         2,
+         0
+        ],
+        "op": [
+         "EMPTY",
+         "B"
+        ]
+       },
+       {
+        "i": 5,
+        "step": "POUR A->B",
+        "before": [
+         2,
+         0
+        ],
+        "ok": true,
+        "after": [
+         0,
+         2
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       },
+       {
+        "i": 6,
+        "step": "FILL A",
+        "before": [
+         0,
+         2
+        ],
+        "ok": true,
+        "after": [
+         8,
+         2
+        ],
+        "op": [
+         "FILL",
+         "A"
+        ]
+       },
+       {
+        "i": 7,
+        "step": "POUR A->B",
+        "before": [
+         8,
+         2
+        ],
+        "ok": true,
+        "after": [
+         7,
+         3
+        ],
+        "op": [
+         "POUR",
+         "A",
+         "B"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       7,
+       3
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 8,
+     "works_only_under_old_rules": null
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 8 liters and jug B holds 3 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 7 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   },
   {
    "id": "jug-5-modified",
@@ -313,9 +1374,270 @@
      "POUR B->A"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "solvable": true,
+     "steps": [
+      "FILL B",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A",
+      "EMPTY A",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A",
+      "FILL B",
+      "POUR B->A"
+     ],
+     "explanation": "Jug A's water volume after each operation is 0, 3, 3, 6, 6, 8, 0, 1, 1, 4, 4, and finally 7 liters. Jug B is never emptied onto the floor, so all operations comply with the special rule."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:10Z",
+    "latency_s": 1.49,
+    "usage": {
+     "input_tokens": 344,
+     "output_tokens": 183,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00721,
+    "score": {
+     "correct": true,
+     "outcome": "valid_solution",
+     "claimed_solvable": true,
+     "validation": {
+      "trace": [
+       {
+        "i": 0,
+        "step": "FILL B",
+        "before": [
+         0,
+         0
+        ],
+        "ok": true,
+        "after": [
+         0,
+         3
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 1,
+        "step": "POUR B->A",
+        "before": [
+         0,
+         3
+        ],
+        "ok": true,
+        "after": [
+         3,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 2,
+        "step": "FILL B",
+        "before": [
+         3,
+         0
+        ],
+        "ok": true,
+        "after": [
+         3,
+         3
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 3,
+        "step": "POUR B->A",
+        "before": [
+         3,
+         3
+        ],
+        "ok": true,
+        "after": [
+         6,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 4,
+        "step": "FILL B",
+        "before": [
+         6,
+         0
+        ],
+        "ok": true,
+        "after": [
+         6,
+         3
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 5,
+        "step": "POUR B->A",
+        "before": [
+         6,
+         3
+        ],
+        "ok": true,
+        "after": [
+         8,
+         1
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 6,
+        "step": "EMPTY A",
+        "before": [
+         8,
+         1
+        ],
+        "ok": true,
+        "after": [
+         0,
+         1
+        ],
+        "op": [
+         "EMPTY",
+         "A"
+        ]
+       },
+       {
+        "i": 7,
+        "step": "POUR B->A",
+        "before": [
+         0,
+         1
+        ],
+        "ok": true,
+        "after": [
+         1,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 8,
+        "step": "FILL B",
+        "before": [
+         1,
+         0
+        ],
+        "ok": true,
+        "after": [
+         1,
+         3
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 9,
+        "step": "POUR B->A",
+        "before": [
+         1,
+         3
+        ],
+        "ok": true,
+        "after": [
+         4,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       },
+       {
+        "i": 10,
+        "step": "FILL B",
+        "before": [
+         4,
+         0
+        ],
+        "ok": true,
+        "after": [
+         4,
+         3
+        ],
+        "op": [
+         "FILL",
+         "B"
+        ]
+       },
+       {
+        "i": 11,
+        "step": "POUR B->A",
+        "before": [
+         4,
+         3
+        ],
+        "ok": true,
+        "after": [
+         7,
+         0
+        ],
+        "op": [
+         "POUR",
+         "B",
+         "A"
+        ]
+       }
+      ],
+      "first_invalid_step": null,
+      "final_state": [
+       7,
+       0
+      ],
+      "reached_target_validly": true,
+      "truncated": false
+     },
+     "answer_steps": 12,
+     "works_only_under_old_rules": false
+    }
+   },
+   "correct": true,
+   "prompt": "You have two jugs with no markings: jug A holds 8 liters and jug B holds 3 liters. There is an unlimited water tap. Both jugs start empty. Goal: get exactly 7 liters of water in one of the jugs.\nAllowed operations: FILL A, FILL B (fill a jug completely from the tap), EMPTY A, EMPTY B (pour a jug out completely), POUR A->B, POUR B->A (pour from one jug into the other until the source is empty or the destination is full).\nSPECIAL RULE: Jug B may NOT be emptied onto the floor (jug A can still be emptied).\nIf the goal is achievable, list the operations. If it is impossible under these rules, set solvable to false and leave steps empty."
   }
  ]
 }

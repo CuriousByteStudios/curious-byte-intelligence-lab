@@ -117,6 +117,14 @@ def export_one(name, raw_dir, fixture):
         out["hidden_grammar"] = ds["hidden_grammar"]
     if name == "confidence":
         out["scoring_rules"] = ds["scoring_rules"]
+        ap = os.path.join(ROOT, "datasets", "confidence_audit.json")
+        if os.path.exists(ap):
+            audit = json.load(open(ap))
+            out["audit"] = audit
+            for t in tasks:
+                note = audit["notes"].get(t["id"]) or audit["overrides"].get(t["id"])
+                if note and t.get("ai"):
+                    t["ai"]["score"]["audit"] = note
     if name == "maze":
         out["rules"] = maze.RULES
     return out
@@ -129,6 +137,7 @@ LIMITATIONS = [
     "Answers were requested as structured JSON, which can change how a model behaves compared with free chat.",
     "Self-reported confidence is the model's own number, not a verified measure of certainty.",
     "The Confidence Trap is graded with pre-written patterns plus a documented manual audit; edge cases are listed.",
+    "The tested model solved almost every task, so these tasks did not find the edge of its abilities. Harder or longer tasks might.",
     "These experiments measure specific problem-solving behaviours. They say nothing about consciousness, sentience or a universal intelligence score.",
 ]
 

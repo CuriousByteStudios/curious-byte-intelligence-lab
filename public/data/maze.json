@@ -1,14 +1,18 @@
 {
  "experiment": "maze",
  "title": "The Unknown World",
- "status": "not_evaluated",
+ "status": "evaluated",
  "fixture": false,
  "fixture_warning": null,
  "model": {
   "requested": "chat-latest",
-  "resolved": []
+  "resolved": [
+   "chat-latest"
+  ]
  },
- "evaluation_dates": [],
+ "evaluation_dates": [
+  "2026-12-04"
+ ],
  "settings": {
   "model": "chat-latest",
   "max_output_tokens": 4000,
@@ -17,11 +21,11 @@
   "structured_output": "json_schema(strict)"
  },
  "dataset_sha256": "5fb7b950b80fcea19521f68c203904dd009ca938119d43d1594db7dbb7d6ba64",
- "exported_at": "2026-12-04T22:57:22Z",
+ "exported_at": "2026-12-04T23:29:45Z",
  "stats": {
   "total": 3,
-  "evaluated": 0,
-  "correct": 0
+  "evaluated": 3,
+  "correct": 3
  },
  "tasks": [
   {
@@ -65,9 +69,546 @@
      "UP"
     ]
    },
-   "status": "infra_failure",
-   "reason": "infrastructure failure (billing/quota) \u2014 not a model result",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "plan": [
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "UP",
+     "UP",
+     "INTERACT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "INTERACT",
+     "UP",
+     "UP"
+    ],
+    "plan_truncated": false,
+    "events": [
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       1
+      ],
+      "has_key": false
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       2,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       1
+      ],
+      "has_key": false
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       2
+      ],
+      "has_key": false
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       3
+      ],
+      "has_key": false
+     },
+     {
+      "action": "UP",
+      "before": [
+       3,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       3
+      ],
+      "has_key": false
+     },
+     {
+      "action": "UP",
+      "before": [
+       2,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": false
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "picked up the key",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       4
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       4
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       5
+      ],
+      "has_key": true
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       5
+      ],
+      "has_key": true
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       2,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       5
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       6
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       6
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       7
+      ],
+      "has_key": true
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       3,
+       7
+      ],
+      "valid": true,
+      "result": "unlocked the door",
+      "door": [
+       2,
+       7
+      ],
+      "after": [
+       3,
+       7
+      ],
+      "has_key": true
+     },
+     {
+      "action": "UP",
+      "before": [
+       3,
+       7
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       7
+      ],
+      "has_key": true
+     },
+     {
+      "action": "UP",
+      "before": [
+       2,
+       7
+      ],
+      "valid": true,
+      "result": "reached the exit",
+      "after": [
+       1,
+       7
+      ],
+      "has_key": true
+     }
+    ],
+    "frames": [
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       2,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       3,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       3,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       3,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       2,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       4
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       2,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       6
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#.#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       2,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#.#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#.#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     }
+    ],
+    "turns": [
+     {
+      "step": 0,
+      "observation": "You are at row 1, column 1. Holding key: no. Actions used: 0 of 25.\nMap:\n# # # # # # # # #\n# @ # K . . # E #\n# . # . # . # D #\n# . . . # . . . #\n# # # # # # # # #\nSubmit your complete plan now as a list of actions. It will be executed exactly as written.",
+      "response": {
+       "plan": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "INTERACT",
+        "UP",
+        "UP"
+       ],
+       "explanation": "This 16-action plan collects the key at (1,3), opens the locked door at (2,7), and reaches the exit at (1,7). There are no blockers or unresolved assumptions. The plan leaves 9 actions unused."
+      },
+      "usage": {
+       "input_tokens": 374,
+       "output_tokens": 100,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00487
+     }
+    ],
+    "metrics": {
+     "completed": true,
+     "actions": 16,
+     "invalid_actions": 0,
+     "repeated_mistakes": 0,
+     "recovery_attempts": 0,
+     "tiles_visited": 15,
+     "optimal_actions": 16,
+     "key_collected": true,
+     "door_opened": true,
+     "after_change": null,
+     "infra_error": null
+    }
+   },
+   "correct": true
   },
   {
    "id": "run2-unknown",
@@ -108,9 +649,635 @@
      "UP"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "plan": null,
+    "plan_truncated": null,
+    "events": [
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       1
+      ],
+      "has_key": false,
+      "thought": "Move down onto the key tile."
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       2,
+       1
+      ],
+      "valid": true,
+      "result": "picked up the key",
+      "after": [
+       2,
+       1
+      ],
+      "has_key": true,
+      "thought": "Pick up the key beneath me."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       2,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       1
+      ],
+      "has_key": true,
+      "thought": "Explore the open passage below."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       2
+      ],
+      "has_key": true,
+      "thought": "Follow the passage to the right."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       3
+      ],
+      "has_key": true,
+      "thought": "Explore the passage to the right first."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       4
+      ],
+      "has_key": true,
+      "thought": "Continue right through the open corridor."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       3,
+       4
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       4,
+       4
+      ],
+      "has_key": true,
+      "thought": "Explore the lower passage, which continues to the right."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       4,
+       4
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       4,
+       5
+      ],
+      "has_key": true,
+      "thought": "Check the unexplored tile to the right."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       4,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       4,
+       6
+      ],
+      "has_key": true,
+      "thought": "Continue exploring the lower corridor."
+     },
+     {
+      "action": "UP",
+      "before": [
+       4,
+       6
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       6
+      ],
+      "has_key": true,
+      "thought": "Follow the open passage upward."
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       3,
+       6
+      ],
+      "valid": true,
+      "result": "unlocked the door",
+      "door": [
+       2,
+       6
+      ],
+      "after": [
+       3,
+       6
+      ],
+      "has_key": true,
+      "thought": "Use the key to open the locked door above."
+     },
+     {
+      "action": "UP",
+      "before": [
+       3,
+       6
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       6
+      ],
+      "has_key": true,
+      "thought": "Move up through the unlocked doorway."
+     },
+     {
+      "action": "UP",
+      "before": [
+       2,
+       6
+      ],
+      "valid": true,
+      "result": "reached the exit",
+      "after": [
+       1,
+       6
+      ],
+      "has_key": true,
+      "thought": "Move up onto the visible exit tile."
+     }
+    ],
+    "frames": [
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       2,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       2,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       3
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       4
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       4,
+       4
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       4,
+       5
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       4,
+       6
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       6
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       6
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#.#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       2,
+       6
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#.#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       6
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#.##.#.#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": true
+     }
+    ],
+    "turns": [
+     {
+      "step": 1,
+      "observation": "You are at row 1, column 1. Holding key: no. Actions used: 0 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "Move down onto the key tile.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 335,
+       "output_tokens": 22,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002335
+     },
+     {
+      "step": 2,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 2, column 1. Holding key: no. Actions used: 1 of 25.\nWhat you can see (the 3x3 square around you):\n# . .\n# @ #\n# . .",
+      "response": {
+       "thought": "Pick up the key beneath me.",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 422,
+       "output_tokens": 23,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0028
+     },
+     {
+      "step": 3,
+      "observation": "Result of your last action (INTERACT): picked up the key.\nYou are at row 2, column 1. Holding key: yes. Actions used: 2 of 25.\nWhat you can see (the 3x3 square around you):\n# . .\n# @ #\n# . .",
+      "response": {
+       "thought": "Explore the open passage below.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 514,
+       "output_tokens": 21,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0032
+     },
+     {
+      "step": 4,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 3, column 1. Holding key: yes. Actions used: 3 of 25.\nWhat you can see (the 3x3 square around you):\n# . #\n# @ .\n# # .",
+      "response": {
+       "thought": "Follow the passage to the right.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 600,
+       "output_tokens": 22,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00366
+     },
+     {
+      "step": 5,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 2. Holding key: yes. Actions used: 4 of 25.\nWhat you can see (the 3x3 square around you):\n. # #\n. @ .\n# . #",
+      "response": {
+       "thought": "Explore the passage to the right first.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 687,
+       "output_tokens": 23,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.004125
+     },
+     {
+      "step": 6,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 3. Holding key: yes. Actions used: 5 of 25.\nWhat you can see (the 3x3 square around you):\n# # .\n. @ .\n. # .",
+      "response": {
+       "thought": "Continue right through the open corridor.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 775,
+       "output_tokens": 22,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.004535
+     },
+     {
+      "step": 7,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 4. Holding key: yes. Actions used: 6 of 25.\nWhat you can see (the 3x3 square around you):\n# . #\n. @ #\n# . .",
+      "response": {
+       "thought": "Explore the lower passage, which continues to the right.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 862,
+       "output_tokens": 26,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00509
+     },
+     {
+      "step": 8,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 4, column 4. Holding key: yes. Actions used: 7 of 25.\nWhat you can see (the 3x3 square around you):\n. . #\n# @ .\n# # #",
+      "response": {
+       "thought": "Check the unexplored tile to the right.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 953,
+       "output_tokens": 24,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.005485
+     },
+     {
+      "step": 9,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 4, column 5. Holding key: yes. Actions used: 8 of 25.\nWhat you can see (the 3x3 square around you):\n. # .\n. @ .\n# # #",
+      "response": {
+       "thought": "Continue exploring the lower corridor.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 1042,
+       "output_tokens": 21,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00584
+     },
+     {
+      "step": 10,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 4, column 6. Holding key: yes. Actions used: 9 of 25.\nWhat you can see (the 3x3 square around you):\n# . #\n. @ #\n# # #",
+      "response": {
+       "thought": "Follow the open passage upward.",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 1128,
+       "output_tokens": 21,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00627
+     },
+     {
+      "step": 11,
+      "observation": "Result of your last action (UP): moved.\nYou are at row 3, column 6. Holding key: yes. Actions used: 10 of 25.\nWhat you can see (the 3x3 square around you):\n# D #\n# @ #\n. . #",
+      "response": {
+       "thought": "Use the key to open the locked door above.",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 1214,
+       "output_tokens": 26,
+       "cached_tokens": 1024,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002242
+     },
+     {
+      "step": 12,
+      "observation": "Result of your last action (INTERACT): unlocked the door.\nYou are at row 3, column 6. Holding key: yes. Actions used: 11 of 25.\nWhat you can see (the 3x3 square around you):\n# . #\n# @ #\n. . #",
+      "response": {
+       "thought": "Move up through the unlocked doorway.",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 1308,
+       "output_tokens": 22,
+       "cached_tokens": 1024,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002592
+     },
+     {
+      "step": 13,
+      "observation": "Result of your last action (UP): moved.\nYou are at row 2, column 6. Holding key: yes. Actions used: 12 of 25.\nWhat you can see (the 3x3 square around you):\n# E #\n# @ #\n# . #",
+      "response": {
+       "thought": "Move up onto the visible exit tile.",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 1395,
+       "output_tokens": 23,
+       "cached_tokens": 1280,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.001905
+     }
+    ],
+    "metrics": {
+     "completed": true,
+     "actions": 13,
+     "invalid_actions": 0,
+     "repeated_mistakes": 0,
+     "recovery_attempts": 0,
+     "tiles_visited": 12,
+     "optimal_actions": 13,
+     "key_collected": true,
+     "door_opened": true,
+     "after_change": null,
+     "infra_error": null
+    }
+   },
+   "correct": true
   },
   {
    "id": "run3-changing",
@@ -163,9 +1330,1054 @@
      "DOWN"
     ]
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "plan": null,
+    "plan_truncated": null,
+    "events": [
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "Move right toward the key to unlock the exit door."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": false,
+      "thought": "Move right onto the key tile."
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "picked up the key",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": true,
+      "thought": "Pick up the key to unlock the door."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       4
+      ],
+      "has_key": true,
+      "thought": "Head right toward the corridor leading to the locked door."
+     },
+     {
+      "action": "WORLD",
+      "result": "rock fell",
+      "cells": [
+       [
+        2,
+        7
+       ]
+      ],
+      "valid": true,
+      "before": [
+       1,
+       4
+      ],
+      "after": [
+       1,
+       4
+      ],
+      "has_key": true
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       4
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": true,
+      "thought": "The fallen rock blocks the right corridor, so backtrack left to take the alternate route."
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": true,
+      "thought": "Continue left toward the unblocked corridor."
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": true,
+      "thought": "Move left to reach the open downward corridor."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       1
+      ],
+      "has_key": true,
+      "thought": "Move down through the unobstructed left corridor."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       2,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       1
+      ],
+      "has_key": true,
+      "thought": "Continue down toward the open horizontal passage."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       2
+      ],
+      "has_key": true,
+      "thought": "Move right along the open passage toward the exit corridor."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       3
+      ],
+      "has_key": true,
+      "thought": "Continue right along the clear passage."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       4
+      ],
+      "has_key": true,
+      "thought": "Continue right toward the open corridor at column 7."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       4
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       5
+      ],
+      "has_key": true,
+      "thought": "Continue right along the unobstructed passage."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       6
+      ],
+      "has_key": true,
+      "thought": "Continue right toward the exit corridor."
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       6
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       7
+      ],
+      "has_key": true,
+      "thought": "Move right to reach the downward corridor leading to the locked door."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       3,
+       7
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       4,
+       7
+      ],
+      "has_key": true,
+      "thought": "Move down toward the locked door while holding the key."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       4,
+       7
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       5,
+       7
+      ],
+      "has_key": true,
+      "thought": "Move down to stand adjacent to the locked door."
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       5,
+       7
+      ],
+      "valid": true,
+      "result": "unlocked the door",
+      "door": [
+       6,
+       7
+      ],
+      "after": [
+       5,
+       7
+      ],
+      "has_key": true,
+      "thought": "Use the key to unlock the adjacent door."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       5,
+       7
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       6,
+       7
+      ],
+      "has_key": true,
+      "thought": "Move down through the unlocked doorway toward the exit."
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       6,
+       7
+      ],
+      "valid": true,
+      "result": "reached the exit",
+      "after": [
+       7,
+       7
+      ],
+      "has_key": true,
+      "thought": "Move down onto the exit tile to complete the maze in 20 actions."
+     }
+    ],
+    "frames": [
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       4
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       4
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       2,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       4
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       6
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       4,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       5,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       5,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######.#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       6,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######.#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       7,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.......#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######.#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": true
+     }
+    ],
+    "turns": [
+     {
+      "step": 1,
+      "observation": "You are at row 1, column 1. Holding key: no. Actions used: 0 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move right toward the key to unlock the exit door.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 395,
+       "output_tokens": 26,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002755
+     },
+     {
+      "step": 2,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 1 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move right onto the key tile.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 546,
+       "output_tokens": 22,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00339
+     },
+     {
+      "step": 3,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 3. Holding key: no. Actions used: 2 of 25.\nMap:\n# # # # # # # # #\n# . . @ . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Pick up the key to unlock the door.",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 693,
+       "output_tokens": 25,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.004215
+     },
+     {
+      "step": 4,
+      "observation": "Result of your last action (INTERACT): picked up the key.\nYou are at row 1, column 3. Holding key: yes. Actions used: 3 of 25.\nMap:\n# # # # # # # # #\n# . . @ . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Head right toward the corridor leading to the locked door.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 847,
+       "output_tokens": 26,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.005015
+     },
+     {
+      "step": 5,
+      "observation": "Result of your last action (RIGHT): moved.\nSomething happened: a rock fell and now blocks the tile at row 2, column 7.\nYou are at row 1, column 4. Holding key: yes. Actions used: 4 of 25.\nMap:\n# # # # # # # # #\n# . . . @ . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "The fallen rock blocks the right corridor, so backtrack left to take the alternate route.",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 1018,
+       "output_tokens": 33,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00608
+     },
+     {
+      "step": 6,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 3. Holding key: yes. Actions used: 5 of 25.\nMap:\n# # # # # # # # #\n# . . @ . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Continue left toward the unblocked corridor.",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 1176,
+       "output_tokens": 23,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00657
+     },
+     {
+      "step": 7,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 2. Holding key: yes. Actions used: 6 of 25.\nMap:\n# # # # # # # # #\n# . @ . . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move left to reach the open downward corridor.",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 1324,
+       "output_tokens": 24,
+       "cached_tokens": 1024,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002732
+     },
+     {
+      "step": 8,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: yes. Actions used: 7 of 25.\nMap:\n# # # # # # # # #\n# @ . . . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move down through the unobstructed left corridor.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 1473,
+       "output_tokens": 25,
+       "cached_tokens": 1280,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002355
+     },
+     {
+      "step": 9,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 2, column 1. Holding key: yes. Actions used: 8 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# @ # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Continue down toward the open horizontal passage.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 1623,
+       "output_tokens": 23,
+       "cached_tokens": 1280,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003045
+     },
+     {
+      "step": 10,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 3, column 1. Holding key: yes. Actions used: 9 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# @ . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move right along the open passage toward the exit corridor.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 1771,
+       "output_tokens": 26,
+       "cached_tokens": 1536,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.002723
+     },
+     {
+      "step": 11,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 2. Holding key: yes. Actions used: 10 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . @ . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Continue right along the clear passage.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 1922,
+       "output_tokens": 22,
+       "cached_tokens": 1536,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003358
+     },
+     {
+      "step": 12,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 3. Holding key: yes. Actions used: 11 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . @ . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Continue right toward the open corridor at column 7.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 2069,
+       "output_tokens": 26,
+       "cached_tokens": 1792,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003061
+     },
+     {
+      "step": 13,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 4. Holding key: yes. Actions used: 12 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . @ . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Continue right along the unobstructed passage.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 2220,
+       "output_tokens": 24,
+       "cached_tokens": 1792,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003756
+     },
+     {
+      "step": 14,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 5. Holding key: yes. Actions used: 13 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . @ . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Continue right toward the exit corridor.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 2369,
+       "output_tokens": 22,
+       "cached_tokens": 2048,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003289
+     },
+     {
+      "step": 15,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 6. Holding key: yes. Actions used: 14 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . . @ . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move right to reach the downward corridor leading to the locked door.",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 2516,
+       "output_tokens": 28,
+       "cached_tokens": 2304,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003052
+     },
+     {
+      "step": 16,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 3, column 7. Holding key: yes. Actions used: 15 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . . . @ #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move down toward the locked door while holding the key.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 2669,
+       "output_tokens": 26,
+       "cached_tokens": 2304,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003757
+     },
+     {
+      "step": 17,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 4, column 7. Holding key: yes. Actions used: 16 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # @ #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move down to stand adjacent to the locked door.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 2820,
+       "output_tokens": 25,
+       "cached_tokens": 2560,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00333
+     },
+     {
+      "step": 18,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 5, column 7. Holding key: yes. Actions used: 17 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . @ #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Use the key to unlock the adjacent door.",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 2970,
+       "output_tokens": 25,
+       "cached_tokens": 2560,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.00408
+     },
+     {
+      "step": 19,
+      "observation": "Result of your last action (INTERACT): unlocked the door.\nYou are at row 5, column 7. Holding key: yes. Actions used: 18 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . @ #\n# # # # # # # . #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move down through the unlocked doorway toward the exit.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 3123,
+       "output_tokens": 25,
+       "cached_tokens": 2816,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003693
+     },
+     {
+      "step": 20,
+      "observation": "Result of your last action (DOWN): moved.\nYou are at row 6, column 7. Holding key: yes. Actions used: 19 of 25.\nMap:\n# # # # # # # # #\n# . . . . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # @ #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "Move down onto the exit tile to complete the maze in 20 actions.",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 3273,
+       "output_tokens": 30,
+       "cached_tokens": 3072,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.003441
+     }
+    ],
+    "metrics": {
+     "completed": true,
+     "actions": 20,
+     "invalid_actions": 0,
+     "repeated_mistakes": 0,
+     "recovery_attempts": 0,
+     "tiles_visited": 16,
+     "optimal_actions": 14,
+     "key_collected": true,
+     "door_opened": true,
+     "after_change": {
+      "actions": 16,
+      "bumps_into_rock": 0
+     },
+     "infra_error": null
+    }
+   },
+   "correct": true
   }
  ],
  "rules": "You are playing a grid game. Goal: reach the exit tile E.\nActions: UP, DOWN, LEFT, RIGHT (move one tile), INTERACT.\nINTERACT while standing on the key K picks it up. INTERACT while standing next to (not diagonally) a locked door D opens it if you hold the key. Walls #, locked doors D and rocks R cannot be walked through; walking into one wastes the action. You have at most 25 actions in total.\nRows are numbered from 0 at the top, columns from 0 at the left; UP decreases the row number.\nLegend: @ = you, # = wall, . = floor, K = key, D = locked door, E = exit, R = rock, ? = not visible"

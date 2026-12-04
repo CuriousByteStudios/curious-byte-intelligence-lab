@@ -164,7 +164,8 @@ def evaluate(name, ds, ev, only_ids=None, out_dir=RAW):
                 bm = getattr(ev, "budget", None)
                 if bm is not None:  # an episode is only started if ALL its steps fit in the budget
                     from budget_manager import cost_usd
-                    need = maze.MAX_ACTIONS * cost_usd(ev.model, 6000, maze.STEP_MAX_OUTPUT_TOKENS)
+                    need = (cost_usd(ev.model, 3000, maze.PLAN_MAX_OUTPUT_TOKENS) if task["mode"] == "plan" else
+                            maze.MAX_ACTIONS * cost_usd(ev.model, 6000, maze.STEP_MAX_OUTPUT_TOKENS))
                     if need > bm.headroom():
                         raise BudgetExceeded(f"maze episode needs up to ${need:.2f}, headroom ${bm.headroom():.2f}")
                 ep = maze.run_episode(task, ev.ask)

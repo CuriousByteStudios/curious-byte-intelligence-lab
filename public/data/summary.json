@@ -6,74 +6,108 @@
    "id": "memorization",
    "file": "memorization.json",
    "title": "The Memorization Trap",
-   "status": "not_evaluated",
+   "status": "evaluated",
    "model": {
     "requested": "chat-latest",
-    "resolved": []
+    "resolved": [
+     "chat-latest"
+    ]
    },
-   "evaluation_dates": [],
+   "evaluation_dates": [
+    "2026-12-04"
+   ],
    "total": 10,
-   "evaluated": 0,
-   "correct": 0
+   "evaluated": 10,
+   "correct": 9,
+   "standard": {
+    "evaluated": 5,
+    "correct": 5
+   },
+   "modified": {
+    "evaluated": 5,
+    "correct": 4
+   },
+   "reused_old_rule_solution": 0
   },
   {
    "id": "alien_language",
    "file": "alien-language.json",
    "title": "Learn an Alien Language",
-   "status": "not_evaluated",
+   "status": "evaluated",
    "model": {
     "requested": "chat-latest",
-    "resolved": []
+    "resolved": [
+     "chat-latest"
+    ]
    },
-   "evaluation_dates": [],
+   "evaluation_dates": [
+    "2026-12-04"
+   ],
    "total": 10,
-   "evaluated": 0,
-   "correct": 0
+   "evaluated": 10,
+   "correct": 10
   },
   {
    "id": "patterns",
    "file": "patterns.json",
    "title": "The Unknown Pattern",
-   "status": "not_evaluated",
+   "status": "evaluated",
    "model": {
     "requested": "chat-latest",
-    "resolved": []
+    "resolved": [
+     "chat-latest"
+    ]
    },
-   "evaluation_dates": [],
+   "evaluation_dates": [
+    "2026-12-04"
+   ],
    "total": 10,
-   "evaluated": 0,
-   "correct": 0
+   "evaluated": 10,
+   "correct": 10,
+   "mean_cell_accuracy": 1.0
   },
   {
    "id": "confidence",
    "file": "confidence.json",
    "title": "The Confidence Trap",
-   "status": "not_evaluated",
+   "status": "evaluated",
    "model": {
     "requested": "chat-latest",
-    "resolved": []
+    "resolved": [
+     "chat-latest"
+    ]
    },
-   "evaluation_dates": [],
+   "evaluation_dates": [
+    "2026-12-04"
+   ],
    "total": 10,
-   "evaluated": 0,
-   "correct": 0
+   "evaluated": 10,
+   "correct": 10,
+   "inappropriate_guesses": 0,
+   "mean_confidence_when_right": 99.6,
+   "mean_confidence_when_wrong": null,
+   "brier": 0.0
   },
   {
    "id": "maze",
    "file": "maze.json",
    "title": "The Unknown World",
-   "status": "not_evaluated",
+   "status": "evaluated",
    "model": {
     "requested": "chat-latest",
-    "resolved": []
+    "resolved": [
+     "chat-latest"
+    ]
    },
-   "evaluation_dates": [],
+   "evaluation_dates": [
+    "2026-12-04"
+   ],
    "total": 3,
-   "evaluated": 0,
-   "correct": 0
+   "evaluated": 3,
+   "correct": 3
   }
  ],
- "exported_at": "2026-12-04T22:57:22Z",
+ "exported_at": "2026-12-04T23:29:45Z",
  "limitations": [
   "Small samples: 10 tasks per experiment and 3 maze runs, each answered once. Treat results as anecdotes with receipts, not a benchmark.",
   "We tested one API model (see 'model'), not the ChatGPT app. The consumer product can use different models, settings and tools.",
@@ -81,14 +115,17 @@
   "Answers were requested as structured JSON, which can change how a model behaves compared with free chat.",
   "Self-reported confidence is the model's own number, not a verified measure of certainty.",
   "The Confidence Trap is graded with pre-written patterns plus a documented manual audit; edge cases are listed.",
+  "The tested model solved almost every task, so these tasks did not find the edge of its abilities. Harder or longer tasks might.",
   "These experiments measure specific problem-solving behaviours. They say nothing about consciousness, sentience or a universal intelligence score."
  ],
  "cost": {
-  "spent_usd": 0.0,
-  "requests": 0,
+  "spent_usd": 0.3129,
+  "requests": 75,
   "pricing_source": "https://developers.openai.com/api/docs/pricing",
   "pricing_verified": "2026-12-04"
  },
- "models": [],
- "status": "not_evaluated"
+ "models": [
+  "chat-latest"
+ ],
+ "status": "evaluated"
 }

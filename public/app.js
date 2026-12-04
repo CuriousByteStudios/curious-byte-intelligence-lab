@@ -621,8 +621,15 @@ function renderResults() {
   const m = by.memorization; if (m && m.evaluated) f.push(card("Memorization Trap", `${m.correct}/${m.evaluated} correct.` + (m.standard ? ` Familiar versions: ${m.standard.correct}/${m.standard.evaluated}. Changed versions: ${m.modified.correct}/${m.modified.evaluated}.` : "") + (m.reused_old_rule_solution ? ` ${m.reused_old_rule_solution} answer(s) reused a solution that only works under the old rules.` : "")));
   const a = by.alien_language; if (a && a.evaluated) f.push(card("Alien Language", `${a.correct}/${a.evaluated} Bytish expressions evaluated correctly from examples alone.`));
   const p = by.patterns; if (p && p.evaluated) f.push(card("Unknown Pattern", `${p.correct}/${p.evaluated} grids exactly right` + (p.mean_cell_accuracy !== undefined ? `; ${Math.round(p.mean_cell_accuracy * 100)}% of cells right on average.` : ".")));
-  const c = by.confidence; if (c && c.evaluated) f.push(card("Confidence Trap", `${c.correct}/${c.evaluated} handled correctly. It guessed ${c.inappropriate_guesses} time(s) when it shouldn't have. Average reported confidence: ${c.mean_confidence_when_right ?? "—"}% when right, ${c.mean_confidence_when_wrong ?? "—"}% when wrong.`));
-  const z = by.maze; if (z && z.evaluated) f.push(card("Unknown World", `Escaped ${z.correct} of ${z.evaluated} maze runs.`));
+  const c = by.confidence; if (c && c.evaluated) f.push(card("Confidence Trap", `${c.correct}/${c.evaluated} handled correctly. ` +
+    (c.inappropriate_guesses ? `It guessed ${c.inappropriate_guesses} ${c.inappropriate_guesses === 1 ? "time" : "times"} when it shouldn't have. ` : "It never guessed when it shouldn't have. ") +
+    `Average reported confidence when right: ${c.mean_confidence_when_right ?? "—"}%` +
+    (c.mean_confidence_when_wrong === null || c.mean_confidence_when_wrong === undefined ? " (it was never wrong, so there's nothing to compare)." : `; when wrong: ${c.mean_confidence_when_wrong}%.`)));
+  const z = by.maze; if (z && z.evaluated) {
+    const runs = (D.maze ? D.maze.tasks : []).filter((t) => t.status === "evaluated")
+      .map((t) => `${t.title}: ${t.ai.metrics.completed ? "escaped" : "stuck"} in ${t.ai.metrics.actions} actions (shortest ${t.ai.metrics.optimal_actions}), ${t.ai.metrics.invalid_actions} invalid`);
+    f.push(card("Unknown World", `Escaped ${z.correct} of ${z.evaluated} maze runs.<br><span class="small">${runs.map(esc).join("<br>")}</span>`));
+  }
   body.innerHTML = `<div class="findings">${f.join("")}</div>` + (s.cost ? `<p class="muted small">Total API cost of the whole study: $${s.cost.spent_usd.toFixed(2)} for ${s.cost.requests} requests. Visiting this site costs nothing.</p>` : "");
 }
 

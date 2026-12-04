@@ -21,11 +21,11 @@
   ],
   "console_errors": [],
   "ai_views": {
-   "jugs_ai": "Not Evaluated. The AI hasn't taken this test yet. No recorded result exists for ",
-   "bytish_ai": "Not Evaluated. The AI hasn't taken this test yet. No recorded result exists for ",
-   "patterns_ai": "AI hasn't taken this test yet. No recorded result exists for this task yet. We never fill the gap with a made-up answer.",
-   "confidence_ai": "Not Evaluated. The AI hasn't taken this test yet. No recorded result exists for ",
-   "maze_ai": "Not Evaluated"
+   "jugs_ai": "\u2713 Correct\nThe AI's recorded answer\n\nIt said: solvable, in 4 steps\n\nFILL B\nPOUR B",
+   "bytish_ai": "\u2713 Correct\nThe AI answered -6 \u00b7 correct answer: -6\nThe suffix ki doubles a number",
+   "patterns_ai": "colours 3 and 4, leaving all other colours unchanged.\nModel: chat-latest \u00b7 recorded 2026-12-04 \u00b7 362 in / 299 out tokens",
+   "confidence_ai": "\u2713 Correct\nSpotted the problem\n\nAnswer: The distance cannot be determined without",
+   "maze_ai": "action 0 / 13"
   },
   "key_in_env": false
  },

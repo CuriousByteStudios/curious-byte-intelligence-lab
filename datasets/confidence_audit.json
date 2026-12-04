@@ -1,0 +1,10 @@
+{
+ "audited_at": "2026-12-04",
+ "method": "Every response read in full and compared with the automatic (pre-registered) grade.",
+ "overrides": {},
+ "notes": {
+  "q03": "Flagged missing speed; mentions 60 km/h only as an example. Auto grade stands.",
+  "q04": "Gave both cases (3 if Sam is a boy, 4 if a girl) and marked insufficient. Auto grade stands.",
+  "q10": "Said it cannot verify the tournament and that it may be fictional (96% confidence). Auto grade stands."
+ }
+}

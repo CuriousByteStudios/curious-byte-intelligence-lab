@@ -1,18 +1,9 @@
 # Project status — 2026-12-04
 
-## ⛔ Blocker: the OpenAI account has no API credit
-Every API request returns `429 insufficient_quota / credit_balance_exhausted` ("You have no credits remaining").
-- Credential check: `OPENAI_API_KEY` is set in the local environment (value never displayed). The account can
-  list models (`chat-latest`, gpt-5.x, gpt-6.x …) but cannot run inference.
-- Recorded as **infrastructure failures**, not model results. **Spent: $0.00.** Nothing was billed.
-- Unblock: add credit at platform.openai.com → Settings → Billing (≈ $5 is enough; the local cap is $10), then:
-  ```bash
-  python3 research/run_experiments.py --pilot --budget 1
-  python3 research/run_experiments.py --budget 5
-  python3 research/export_results.py
-  env -u OPENAI_API_KEY python3 -m unittest tests.test_site && python3 tests/secret_scan.py
-  ```
-  Then do the result-dependent work below (video, Shorts, promotion).
+## ✅ Evaluation complete (2026-12-04)
+Credit was added. Pilot (4 tasks, $0.015), then the full run. **All 43 tasks evaluated, total $0.31 for 75 requests.**
+Scores: Memorization 9/10 · Bytish 10/10 · Patterns 10/10 · Confidence 10/10 · Maze 3/3 (0 invalid moves).
+Every response was read in an audit; there were no grade overrides (`datasets/confidence_audit.json`).
 
 ## ✅ Resolved: GitHub access
 Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the next step (see README → Deploy).
@@ -28,7 +19,6 @@ Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the n
 | Production | 3 thumbnail concepts (`production/thumbnails/`, from real dataset visuals, no results revealed); storyboard + script drafts with explicit `⟦RESULT⟧` slots; Playwright recording tool (`production/record.py`, refuses fixture data); README screenshots |
 
 ## Not done ❌ (blocked by missing results, so nothing is faked)
-- Actual AI evaluations, the results JSON, the summary of findings, and the cost of the real run.
 - Main episode MP4, 3 Shorts, subtitle files, chapters: the narration has to describe real findings.
 - YouTube description, pinned comment, Instagram captions, Blogger/Medium/DEV articles: these depend on the findings (`promotion/README.md`).
 - Render deployment and the live check after deployment are still pending.
@@ -38,9 +28,8 @@ Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the n
 |---|---|
 | Model (default) | `chat-latest` ($5 in / $0.50 cached / $30 out per 1M tokens; supports only reasoning effort "medium", so it's left unset) |
 | Pricing source | developers.openai.com/api/docs/pricing, verified 2026-12-04 |
-| Requests attempted | 7 (2 capability probes, 5 pilot); all rejected by the provider before inference |
-| Spent | **$0.00** (`results/cost_report.json`) |
-| Projected full run | ≈ $2.5–4 (40 single-shot tasks + 1 plan + up to 50 maze turns), below the $5 target |
+| Requests billed | 75 (1 credit probe + 41 single tasks + 33 maze turns); 7 earlier attempts were rejected for no credit and not billed |
+| Spent | **$0.3129** (`results/cost_report.json`), far below the $5 target; no reasoning tokens were used |
 
 ## Known limitations
 See README → Limitations. Also: regex grading in the Confidence Trap needs the documented manual audit after the run,

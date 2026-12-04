@@ -1,14 +1,18 @@
 {
  "experiment": "alien_language",
  "title": "Learn an Alien Language",
- "status": "not_evaluated",
+ "status": "evaluated",
  "fixture": false,
  "fixture_warning": null,
  "model": {
   "requested": "chat-latest",
-  "resolved": []
+  "resolved": [
+   "chat-latest"
+  ]
  },
- "evaluation_dates": [],
+ "evaluation_dates": [
+  "2026-12-04"
+ ],
  "settings": {
   "model": "chat-latest",
   "max_output_tokens": 4000,
@@ -17,11 +21,11 @@
   "structured_output": "json_schema(strict)"
  },
  "dataset_sha256": "f1ecc9343d1359c4a6e074f7d945fcfcc35ca1820a1663b482f50f1258a512ca",
- "exported_at": "2026-12-04T22:57:22Z",
+ "exported_at": "2026-12-04T23:29:45Z",
  "stats": {
   "total": 10,
-  "evaluated": 0,
-  "correct": 0
+  "evaluated": 10,
+  "correct": 10
  },
  "tasks": [
   {
@@ -31,9 +35,32 @@
    "expected": {
     "answer": 9
    },
-   "status": "infra_failure",
-   "reason": "infrastructure failure (billing/quota) \u2014 not a model result",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 9,
+     "reasoning": "zor means addition; sov = 4 and tal = 5."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:26:42Z",
+    "latency_s": 1.65,
+    "usage": {
+     "input_tokens": 327,
+     "output_tokens": 31,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.002565,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  sov tal zor\nGive a single integer."
   },
   {
    "id": "c02",
@@ -42,9 +69,32 @@
    "expected": {
     "answer": 18
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 18,
+     "reasoning": "dap = 6, rin = 3, and vek means multiplication."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:11Z",
+    "latency_s": 0.88,
+    "usage": {
+     "input_tokens": 327,
+     "output_tokens": 32,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.002595,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  dap rin vek\nGive a single integer."
   },
   {
    "id": "c03",
@@ -53,9 +103,32 @@
    "expected": {
     "answer": 2
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 2,
+     "reasoning": "nux subtracts the first number from the second: 6 \u2212 4 = 2."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:12Z",
+    "latency_s": 1.21,
+    "usage": {
+     "input_tokens": 328,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00275,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  sov dap nux\nGive a single integer."
   },
   {
    "id": "c04",
@@ -64,9 +137,32 @@
    "expected": {
     "answer": 12
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 12,
+     "reasoning": "dap means 6, and the suffix ki doubles the number."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:13Z",
+    "latency_s": 1.06,
+    "usage": {
+     "input_tokens": 326,
+     "output_tokens": 30,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.00253,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  dapki\nGive a single integer."
   },
   {
    "id": "c05",
@@ -75,9 +171,32 @@
    "expected": {
     "answer": -6
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": -6,
+     "reasoning": "The suffix ki doubles a number, and nux subtracts the first operand from the second."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:15Z",
+    "latency_s": 1.14,
+    "usage": {
+     "input_tokens": 329,
+     "output_tokens": 37,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.002755,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  sovki mip nux\nGive a single integer."
   },
   {
    "id": "c06",
@@ -86,9 +205,32 @@
    "expected": {
     "answer": 20
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 20,
+     "reasoning": "zor means addition and vek means multiplication, evaluated left to right."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:15Z",
+    "latency_s": 0.95,
+    "usage": {
+     "input_tokens": 329,
+     "output_tokens": 30,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.002545,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  mip rin zor sov vek\nGive a single integer."
   },
   {
    "id": "c07",
@@ -97,9 +239,32 @@
    "expected": {
     "answer": 2
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 2,
+     "reasoning": "Nux subtracts the first number from the second, zor adds, and ki doubles. Thus (1 \u2212 5) + 6 = 2."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:17Z",
+    "latency_s": 1.11,
+    "usage": {
+     "input_tokens": 331,
+     "output_tokens": 49,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.003125,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  tal kel nux rinki zor\nGive a single integer."
   },
   {
    "id": "c08",
@@ -108,9 +273,32 @@
    "expected": {
     "answer": 6
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 6,
+     "reasoning": "vek means multiplication, ki doubles a number, and nux subtracts the first operand from the second."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:18Z",
+    "latency_s": 1.39,
+    "usage": {
+     "input_tokens": 331,
+     "output_tokens": 88,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.004295,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  mip rin vek dapki nux\nGive a single integer."
   },
   {
    "id": "c09",
@@ -119,9 +307,32 @@
    "expected": {
     "answer": 21
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": 21,
+     "reasoning": "kel=1, mip=2, rin=3, sov=4; zor means addition and vek means multiplication. Thus (1+2)\u00d7(3+4)=21."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:19Z",
+    "latency_s": 1.1,
+    "usage": {
+     "input_tokens": 331,
+     "output_tokens": 55,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.003305,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  kel mip zor rin sov zor vek\nGive a single integer."
   },
   {
    "id": "c10",
@@ -130,9 +341,32 @@
    "expected": {
     "answer": -1
    },
-   "status": "not_evaluated",
-   "reason": "infrastructure: OpenAI account has no remaining credits",
-   "ai": null
+   "status": "evaluated",
+   "ai": {
+    "response": {
+     "answer": -1,
+     "reasoning": "The suffix ki doubles a number; nux subtracts the first operand from the second, vek multiplies, and zor adds. Evaluating from left to right gives (4 \u2212 6) \u00d7 3 + 5 = \u22121."
+    },
+    "raw_text": null,
+    "status": "completed",
+    "incomplete_reason": null,
+    "resolved_model": "chat-latest",
+    "evaluated_at": "2026-12-04T23:27:20Z",
+    "latency_s": 1.38,
+    "usage": {
+     "input_tokens": 333,
+     "output_tokens": 106,
+     "cached_tokens": 0,
+     "reasoning_tokens": 0
+    },
+    "cost_usd": 0.004845,
+    "score": {
+     "correct": true,
+     "outcome": "correct"
+    }
+   },
+   "correct": true,
+   "prompt": "Bytish is an invented language that describes numbers and arithmetic. Here are Bytish expressions and the numbers they mean:\n  kel mip zor  =  3\n  mip rin zor  =  5\n  rin rin zor  =  6\n  sov kel zor  =  5\n  dap tal zor  =  11\n  mip rin vek  =  6\n  sov mip vek  =  8\n  kel tal nux  =  4\n  mip dap nux  =  4\n  rin sov nux  =  1\n  dap sov nux  =  -2\n  mipki  =  4\n  rinki kel zor  =  7\n  talki  =  10\n  kel mip zor rin vek  =  9\n\nWhat number does this Bytish expression mean?\n  dap mipki nux rin vek tal zor\nGive a single integer."
   }
  ],
  "examples": [

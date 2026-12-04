@@ -1,10 +1,53 @@
 {
- "spent_usd": 0.0,
- "limit_usd": 1.0,
+ "spent_usd": 0.3129,
+ "limit_usd": 5.0,
  "hard_cap_usd": 10.0,
- "contingency_usd": 0.1,
+ "contingency_usd": 0.5,
  "pricing_source": "https://developers.openai.com/api/docs/pricing",
  "pricing_verified": "2026-12-04",
- "by_experiment": {},
- "requests": 0
+ "by_experiment": {
+  "probe": {
+   "requests": 1,
+   "input_tokens": 99,
+   "output_tokens": 12,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.000855
+  },
+  "memorization": {
+   "requests": 10,
+   "input_tokens": 3346,
+   "output_tokens": 1465,
+   "reasoning_tokens": 384,
+   "cost_usd": 0.06068
+  },
+  "alien_language": {
+   "requests": 10,
+   "input_tokens": 3292,
+   "output_tokens": 495,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.03131
+  },
+  "patterns": {
+   "requests": 10,
+   "input_tokens": 4804,
+   "output_tokens": 1045,
+   "reasoning_tokens": 192,
+   "cost_usd": 0.05537
+  },
+  "confidence": {
+   "requests": 10,
+   "input_tokens": 1982,
+   "output_tokens": 871,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.03604
+  },
+  "maze": {
+   "requests": 34,
+   "input_tokens": 48426,
+   "output_tokens": 902,
+   "reasoning_tokens": 0,
+   "cost_usd": 0.128646
+  }
+ },
+ "requests": 75
 }
