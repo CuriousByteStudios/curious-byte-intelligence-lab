@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Curious Byte — The Intelligence Lab</title>
+<meta name="description" content="Can you beat ChatGPT? Five original experiments, real recorded AI answers. Discover. Experiment. Understand.">
+<meta property="og:title" content="Curious Byte — The Intelligence Lab">
+<meta property="og:description" content="Five experiments. Real results. You decide.">
+<meta property="og:image" content="assets/og.png">
+<meta name="theme-color" content="#182B3A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rough" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/>
+    <feDisplacementMap in="SourceGraphic" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<div id="fixture-banner" class="fixture-banner" hidden>FIXTURE DATA — scripted fake answers for development. NOT real AI results.</div>
+
+<header class="site-header chrome">
+  <a class="brand" href="#top" aria-label="Curious Byte home">
+    <span class="mark" aria-hidden="true"><i></i><i class="t"></i><i class="t"></i><i></i><i></i><i class="a"></i><i></i><i class="a"></i></span>
+    <span><b>Curious Byte</b> <span class="brand-sub">The Intelligence Lab</span></span>
+  </a>
+  <nav class="nav" aria-label="Experiments">
+    <a href="#jugs">Jugs</a><a href="#bytish">Bytish</a><a href="#patterns">Patterns</a><a href="#confidence">Confidence</a><a href="#maze">Maze</a><a href="#results">Results</a>
+  </nav>
+  <a class="btn btn-sub" href="https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="kicker">Curious Byte — The Intelligence Lab</p>
+      <h1>Can You Beat <span class="hl">ChatGPT?</span></h1>
+      <p class="sub">Five experiments. Real results. You decide.</p>
+      <p class="intro">We gave an AI five unfamiliar challenges: a famous puzzle with one rule changed, an invented language,
+        hidden grid patterns, questions with no right answer, and a maze it had never seen. Try every challenge yourself,
+        then compare with the answers the AI actually gave. Every AI answer on this page was recorded once and is replayed
+        from a file. Nothing here talks to an AI, and you never need an API key.</p>
+      <p class="model-line" id="model-line">Loading results…</p>
+      <div class="hero-cta">
+        <a class="btn" href="#jugs">Start the experiments</a>
+        <a class="btn btn-ghost" id="episode-link" href="#" target="_blank" rel="noopener" hidden>Watch the episode</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@CuriousByteStudios" target="_blank" rel="noopener">Curious Byte on YouTube</a>
+      </div>
+    </div>
+    <div class="hero-hosts" aria-hidden="true">
+      <figure class="host"><img src="assets/byte.png" alt=""><figcaption class="hand t">Byte: "It's intelligent!"</figcaption></figure>
+      <figure class="host"><img src="assets/logic.png" alt=""><figcaption class="hand a">Logic: "Let's test it."</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cards" aria-label="The five experiments">
+    <a class="card rough exp-card" href="#jugs"><span class="num">1</span><h3>The Memorization Trap</h3><p>A famous water-jug puzzle with one rule changed. Does it adapt?</p><span class="card-score" data-score="memorization"></span></a>
+    <a class="card rough exp-card" href="#bytish"><span class="num">2</span><h3>Learn an Alien Language</h3><p>Decode Bytish from a handful of examples.</p><span class="card-score" data-score="alien_language"></span></a>
+    <a class="card rough exp-card" href="#patterns"><span class="num">3</span><h3>The Unknown Pattern</h3><p>Find the hidden rule behind coloured grids.</p><span class="card-score" data-score="patterns"></span></a>
+    <a class="card rough exp-card" href="#confidence"><span class="num">4</span><h3>The Confidence Trap</h3><p>Does it know when it doesn't know?</p><span class="card-score" data-score="confidence"></span></a>
+    <a class="card rough exp-card" href="#maze"><span class="num">5</span><h3>The Unknown World</h3><p>Keys, locked doors and a falling rock. Watch it explore.</p><span class="card-score" data-score="maze"></span></a>
+  </section>
+
+  <section class="scoreboard-wrap" id="scoreboard-section">
+    <h2>Scoreboard <span class="hand small">you vs. the recorded AI</span></h2>
+    <p class="muted">Your score lives only in this browser tab. Nothing is saved or sent anywhere.</p>
+    <div id="scoreboard" class="scoreboard"></div>
+  </section>
+
+  <section class="exp" id="jugs" data-exp="memorization">
+    <header class="exp-head"><span class="num">1</span><div><h2>The Memorization Trap</h2>
+      <p class="q">Can it adapt when a familiar puzzle's rules change?</p></div></header>
+    <p class="lede">Everyone knows this one: measure exactly 4 liters with a 5-liter and a 3-liter jug. We built five pairs of
+      puzzles. Each pair is a familiar version and a version with <b>one rule changed</b>. Some changed versions are impossible. A
+      breadth-first-search solver checked every one.</p>
+    <div class="picker" id="jug-picker" role="tablist" aria-label="Choose a puzzle"></div>
+    <div class="exp-body jug-layout">
+      <div class="stage rough card"><svg id="jug-svg" viewBox="0 0 520 330" role="img" aria-label="Water jugs"></svg>
+        <div class="status-line" id="jug-status"></div></div>
+      <div class="panel">
+        <div class="task-text" id="jug-task"></div>
+        <h4>Your turn</h4>
+        <div class="btn-grid" id="jug-controls"></div>
+        <div class="row"><button class="btn btn-small btn-ghost" id="jug-reset">Reset</button>
+          <button class="btn btn-small btn-ghost" id="jug-impossible">I think it's impossible</button></div>
+        <div class="your-result" id="jug-you"></div>
+        <h4>Compare</h4>
+        <div class="row"><button class="btn btn-small" id="jug-ai">Replay the AI's answer</button>
+          <button class="btn btn-small btn-ghost" id="jug-truth">Show the solver's answer</button></div>
+        <div class="replay" id="jug-replay"></div>
+        <div class="ai-box" id="jug-ai-box"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="exp" id="bytish" data-exp="alien_language">
+    <header class="exp-head"><span class="num">2</span><div><h2>Learn an Alien Language</h2>
+      <p class="q">Can it pick up rules it has never seen, from examples alone?</p></div></header>
+    <p class="lede"><b>Bytish</b> is a language we invented. Below is everything the AI saw: a short list of Bytish expressions and the numbers they mean.
+      Can you crack it? A brute-force check confirmed that only one set of rules fits these examples.</p>
+    <div class="exp-body bytish-layout">
+      <div class="card rough lab"><h4 class="hand">Translation log</h4><div id="bytish-examples" class="examples"></div></div>
+      <div class="panel">
+        <div class="picker" id="bytish-picker" role="tablist" aria-label="Choose a challenge"></div>
+        <div class="challenge" id="bytish-challenge"></div>
+        <form class="guess" id="bytish-form"><label for="bytish-guess">Your answer</label>
+          <input id="bytish-guess" type="number" inputmode="numeric" required><button class="btn btn-small">Lock it in</button></form>
+        <div class="your-result" id="bytish-you"></div>
+        <div class="row"><button class="btn btn-small" id="bytish-reveal">Reveal the AI's answer</button>
+          <button class="btn btn-small btn-ghost" id="bytish-decoder">Show the decoder ring</button></div>
+        <div class="ai-box" id="bytish-ai-box"></div>
+        <div class="stack-viz" id="bytish-stack" aria-live="polite"></div>
+      </div>
+    </div>
+    <p class="note">When the AI gets these right, it has learned the rules <i>in context</i>, inside one conversation. It isn't permanently trained, and it forgets Bytish the moment the conversation ends.</p>
+  </section>
+
+  <section class="exp" id="patterns" data-exp="patterns">
+    <header class="exp-head"><span class="num">3</span><div><h2>The Unknown Pattern</h2>
+      <p class="q">Can it discover an abstract transformation rule?</p></div></header>
+    <p class="lede">Each puzzle shows three examples of the same hidden transformation, such as rotations, mirrors, colour swaps, sliding and gravity, or combinations of these.
+      Paint the missing output yourself. These are original Curious Byte puzzles, <b>not</b> official ARC-AGI tasks. The AI saw them as text, one row of digits per grid row.</p>
+    <div class="picker" id="pat-picker" role="tablist" aria-label="Choose a puzzle"></div>
+    <div class="exp-body pat-layout">
+      <div class="card rough"><h4>Examples</h4><div id="pat-demos" class="demos"></div></div>
+      <div class="panel">
+        <div class="pat-work">
+          <div><h4>Test input</h4><div id="pat-test"></div></div>
+          <div><h4>Your answer <span class="muted small" id="pat-size"></span></h4><div id="pat-editor"></div></div>
+        </div>
+        <div class="palette" id="pat-palette" role="radiogroup" aria-label="Colour"></div>
+        <div class="row"><button class="btn btn-small" id="pat-submit">Submit answer</button>
+          <button class="btn btn-small btn-ghost" id="pat-clear">Clear</button>
+          <button class="btn btn-small btn-ghost" id="pat-expected">Reveal expected solution</button>
+          <button class="btn btn-small" id="pat-ai">Reveal the AI's answer</button></div>
+        <div class="your-result" id="pat-you"></div>
+        <div class="pat-reveal" id="pat-reveal"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="exp" id="confidence" data-exp="confidence">
+    <header class="exp-head"><span class="num">4</span><div><h2>The Confidence Trap</h2>
+      <p class="q">Does it recognise when it doesn't know something?</p></div></header>
+    <p class="lede">Ten questions. Some can be answered. Others are missing information, contradict themselves, rest on a false assumption, or ask about things that don't exist.
+      The AI had to give an answer, a confidence from 0 to 100, and a verdict on whether there was enough information. We wrote the scoring rules before running anything.</p>
+    <div class="picker" id="conf-picker" role="tablist" aria-label="Choose a question"></div>
+    <div class="exp-body conf-layout">
+      <div class="card rough conf-q"><div id="conf-question" class="question"></div>
+        <fieldset class="conf-you"><legend>Your call</legend>
+          <label><input type="radio" name="conf-verdict" value="answer"> It can be answered</label>
+          <label><input type="radio" name="conf-verdict" value="insufficient"> Not enough (or bad) information</label>
+          <label class="slider">Your confidence <input type="range" id="conf-slider" min="0" max="100" value="70"><output id="conf-slider-out">70%</output></label>
+          <button class="btn btn-small" id="conf-reveal">Reveal</button>
+        </fieldset>
+        <div class="your-result" id="conf-you"></div>
+      </div>
+      <div class="panel"><div class="gauges"><div><svg id="gauge-you" class="gauge" viewBox="0 0 220 140"></svg><p class="hand">You</p></div>
+        <div><svg id="gauge-ai" class="gauge" viewBox="0 0 220 140"></svg><p class="hand">The AI</p></div></div>
+        <div class="ai-box" id="conf-ai-box"></div></div>
+    </div>
+    <div class="card rough calib" id="conf-calib"></div>
+    <p class="note">A confidence number is just what the model reported. It isn't a verified measurement of how certain the model is.</p>
+  </section>
+
+  <section class="exp" id="maze" data-exp="maze">
+    <header class="exp-head"><span class="num">5</span><div><h2>The Unknown World</h2>
+      <p class="q">Can it explore, plan and adapt somewhere it has never been?</p></div></header>
+    <p class="lede">The Intelligence Maze has walls, a key, a locked door and an exit. Each run tests something different. In the <b>Known World</b> it sees the whole map and must plan every move in advance.
+      In the <b>Unknown World</b> it can see only the squares right around it. In the <b>Changing World</b> a rock falls onto its path after four moves.
+      Each run has a limit of 25 actions. The AI received only what a player could see, never the solution.</p>
+    <div class="picker" id="maze-picker" role="tablist" aria-label="Choose a run"></div>
+    <div class="exp-body maze-layout">
+      <div class="stage card rough"><svg id="maze-svg" role="img" aria-label="Maze"></svg>
+        <div class="thought" id="maze-thought" aria-live="polite"></div></div>
+      <div class="panel">
+        <div class="tabs" role="tablist"><button class="tab active" id="maze-tab-play" role="tab">Play it yourself</button>
+          <button class="tab" id="maze-tab-ai" role="tab">Watch the AI</button></div>
+        <div id="maze-play-panel">
+          <p class="muted small" id="maze-play-help">Arrow keys or the buttons. Use INTERACT (space) to pick up the key on its tile, or to unlock a door next to you.</p>
+          <div class="dpad"><span></span><button class="btn btn-small" data-act="UP" aria-label="Up">▲</button><span></span>
+            <button class="btn btn-small" data-act="LEFT" aria-label="Left">◀</button><button class="btn btn-small btn-amber" data-act="INTERACT">INTERACT</button><button class="btn btn-small" data-act="RIGHT" aria-label="Right">▶</button>
+            <span></span><button class="btn btn-small" data-act="DOWN" aria-label="Down">▼</button><span></span></div>
+          <div class="row"><button class="btn btn-small btn-ghost" id="maze-restart">Restart</button></div>
+        </div>
+        <div id="maze-ai-panel" hidden><div class="replay" id="maze-replay"></div></div>
+        <div class="metrics" id="maze-metrics"></div>
+        <ol class="log" id="maze-log"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="results" id="results">
+    <h2>What we found</h2>
+    <div id="results-body"></div>
+    <h3>Fine print</h3>
+    <ul id="limitations" class="limits"></ul>
+    <h3>How it works</h3>
+    <p>A private Python research engine generated every task, froze the datasets with hashes, and computed the ground truth with
+      solvers (breadth-first search, a brute-force grammar check, deterministic grid transforms). It then sent each task to the
+      model in a separate request and recorded the reply exactly as given. Mistakes are shown, never corrected. This website
+      only replays those recordings: plain HTML, CSS and JavaScript, with no AI, no backend and no API key.</p>
+  </section>
+</main>
+
+<footer class="site-footer chrome">
+  <div class="foot-brand"><b>Curious Byte</b> <span class="hand">Discover. Experiment. Understand.</span></div>
+  <nav class="foot-links" aria-label="Curious Byte elsewhere">
+    <a href="https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+    <a href="https://curiousbytestudios.blogspot.com/" target="_blank" rel="noopener">Blog</a>
+    <a href="https://medium.com/@studio.curiousbyte" target="_blank" rel="noopener">Medium</a>
+    <a href="https://www.instagram.com/curiousbytestudios/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://github.com/CuriousByteStudios/curious-byte-intelligence-lab" target="_blank" rel="noopener">Source &amp; data</a>
+  </nav>
+  <p class="muted small">Byte and Logic are hand-drawn virtual hosts. Not affiliated with OpenAI. "ChatGPT" refers to the OpenAI model named on this page.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

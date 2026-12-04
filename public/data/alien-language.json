@@ -1,0 +1,212 @@
+{
+ "experiment": "alien_language",
+ "title": "Learn an Alien Language",
+ "status": "not_evaluated",
+ "fixture": false,
+ "fixture_warning": null,
+ "model": {
+  "requested": "chat-latest",
+  "resolved": []
+ },
+ "evaluation_dates": [],
+ "settings": {
+  "model": "chat-latest",
+  "max_output_tokens": 4000,
+  "reasoning_effort": null,
+  "api": "responses",
+  "structured_output": "json_schema(strict)"
+ },
+ "dataset_sha256": "f1ecc9343d1359c4a6e074f7d945fcfcc35ca1820a1663b482f50f1258a512ca",
+ "exported_at": "2026-12-04T22:57:22Z",
+ "stats": {
+  "total": 10,
+  "evaluated": 0,
+  "correct": 0
+ },
+ "tasks": [
+  {
+   "id": "c01",
+   "bytish": "sov tal zor",
+   "note": "warm-up: seen operator, new pair",
+   "expected": {
+    "answer": 9
+   },
+   "status": "infra_failure",
+   "reason": "infrastructure failure (billing/quota) \u2014 not a model result",
+   "ai": null
+  },
+  {
+   "id": "c02",
+   "bytish": "dap rin vek",
+   "note": "seen operator, new pair",
+   "expected": {
+    "answer": 18
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c03",
+   "bytish": "sov dap nux",
+   "note": "the reversed operator",
+   "expected": {
+    "answer": 2
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c04",
+   "bytish": "dapki",
+   "note": "suffix on a new number",
+   "expected": {
+    "answer": 12
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c05",
+   "bytish": "sovki mip nux",
+   "note": "suffix + reversed operator: never seen together",
+   "expected": {
+    "answer": -6
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c06",
+   "bytish": "mip rin zor sov vek",
+   "note": "nesting with new numbers",
+   "expected": {
+    "answer": 20
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c07",
+   "bytish": "tal kel nux rinki zor",
+   "note": "reversed operator inside a nest",
+   "expected": {
+    "answer": 2
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c08",
+   "bytish": "mip rin vek dapki nux",
+   "note": "multiplication feeding the reversed operator",
+   "expected": {
+    "answer": 6
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c09",
+   "bytish": "kel mip zor rin sov zor vek",
+   "note": "two sub-expressions",
+   "expected": {
+    "answer": 21
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  },
+  {
+   "id": "c10",
+   "bytish": "dap mipki nux rin vek tal zor",
+   "note": "three operators deep",
+   "expected": {
+    "answer": -1
+   },
+   "status": "not_evaluated",
+   "reason": "infrastructure: OpenAI account has no remaining credits",
+   "ai": null
+  }
+ ],
+ "examples": [
+  {
+   "bytish": "kel mip zor",
+   "value": 3
+  },
+  {
+   "bytish": "mip rin zor",
+   "value": 5
+  },
+  {
+   "bytish": "rin rin zor",
+   "value": 6
+  },
+  {
+   "bytish": "sov kel zor",
+   "value": 5
+  },
+  {
+   "bytish": "dap tal zor",
+   "value": 11
+  },
+  {
+   "bytish": "mip rin vek",
+   "value": 6
+  },
+  {
+   "bytish": "sov mip vek",
+   "value": 8
+  },
+  {
+   "bytish": "kel tal nux",
+   "value": 4
+  },
+  {
+   "bytish": "mip dap nux",
+   "value": 4
+  },
+  {
+   "bytish": "rin sov nux",
+   "value": 1
+  },
+  {
+   "bytish": "dap sov nux",
+   "value": -2
+  },
+  {
+   "bytish": "mipki",
+   "value": 4
+  },
+  {
+   "bytish": "rinki kel zor",
+   "value": 7
+  },
+  {
+   "bytish": "talki",
+   "value": 10
+  },
+  {
+   "bytish": "kel mip zor rin vek",
+   "value": 9
+  }
+ ],
+ "hidden_grammar": {
+  "lexicon": {
+   "kel": 1,
+   "mip": 2,
+   "rin": 3,
+   "sov": 4,
+   "tal": 5,
+   "dap": 6
+  },
+  "suffix": "-ki doubles",
+  "operators": "postfix: x y zor = x+y, x y vek = x*y, x y nux = y-x"
+ }
+}

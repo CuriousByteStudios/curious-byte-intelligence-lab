@@ -1,0 +1,31 @@
+# Render Blueprint — Curious Byte Intelligence Lab (free static site).
+# Verified against https://render.com/docs/blueprint-spec on 2026-12-04:
+#   static sites = "type: web" + "runtime: static"; staticPublishPath is relative to rootDir.
+# Only public/ is deployed (rootDir). The research engine, datasets and any credentials are never deployed.
+# NO environment variables are configured — the site needs no API key and makes no AI calls.
+services:
+  - type: web
+    runtime: static
+    name: curious-byte-intelligence-lab
+    repo: https://github.com/CuriousByteStudios/curious-byte-intelligence-lab
+    branch: main
+    rootDir: public
+    buildCommand: echo "Static files only - no build step"
+    staticPublishPath: ./
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=300
