@@ -254,3 +254,17 @@ body.record.focus .hero,body.record.focus .cards,body.record.focus .scoreboard-w
 body.record.focus .results.focused{display:block}
 body.record.focus .scoreboard-wrap.focused{display:block}
 body.record .host img{animation:none}
+/* recording mode: experiment first, text minimal, legible at 1080p */
+body.record .lede,body.record .note,body.record #maze-play-help,body.record .picker{display:none}
+body.record main{padding-top:1.2rem}
+body.record .exp-head h2{font-size:2.6rem}
+body.record .q{font-size:1.9rem}
+body.record #maze-svg{max-height:800px}
+body.record .thought{font-size:2.1rem;min-height:2.6em}
+body.record .log{font-size:1.05rem;max-height:420px}
+body.record .ai-card{font-size:1.15rem}
+body.record .ai-card blockquote{font-size:1.15rem}
+body.record .challenge{font-size:2.4rem}
+body.record .examples{font-size:1.15rem}
+body.record .pat-layout{zoom:1.65}
+body.record .pat-work>div:nth-child(2),body.record #pat-palette,body.record #pat-submit,body.record #pat-clear{display:none}

@@ -1,0 +1,11 @@
+0:00 Can ChatGPT pass five tests it's never seen?
+0:31 How we tested
+0:50 Test 1: The Memorization Trap
+1:43 Test 2: Learn an alien language
+2:25 Test 3: Hidden patterns
+2:52 Test 4: The Confidence Trap
+3:36 Test 5: The Unknown World (maze)
+4:28 The rock falls
+4:55 Results: 42 of 43
+5:06 What this doesn't prove
+5:30 So, is it intelligent?

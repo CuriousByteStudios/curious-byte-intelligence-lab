@@ -1,0 +1,32 @@
+<!-- Blogger post: title 'We Gave ChatGPT Five Tests It Had Never Seen. It Got 42 of 43.'
+     Search description: ChatGPT took five original tests: a changed puzzle, an alien language, grid patterns, trick questions and a maze. 42 of 43, and one strange miss.
+     Paste via HTML view; replace placeholders before publishing. -->
+<p><i>A changed puzzle, an alien language, hidden patterns, trick questions and a maze with a falling rock. Every answer recorded and checked by code.</i></p>
+<p>ChatGPT can solve problems most of us can't. Does that make it intelligent? A calculator beats us at multiplication too. So we skipped the arguing and ran an experiment.</p>
+<p>▶️ <b>Watch the experiment:</b> ⟦EPISODE_EMBED_OR_URL⟧</p>
+<h2>Meet Byte and Logic</h2>
+<p>Byte is the curious one ("It's intelligent!"). Logic is the engineer ("Let's test it."). They're our hand-drawn hosts at Curious Byte, a channel where we build small experiments to answer one question at a time.</p>
+<h2>The rules we set ourselves</h2>
+<ul><li><b>Every task was written for this video.</b> Familiar puzzles got a changed rule, and the language and grids were invented, so the exact answers can't be looked up.</li><li><b>Code checks every answer.</b> Breadth-first search for the puzzles and the maze, a brute-force grammar check for the language, deterministic transforms for the grids.</li><li><b>One fresh request per question.</b> We recorded each answer once and never retried a wrong one.</li><li><b>Mistakes stay in.</b> So do successes.</li><li><b>We name what we tested:</b> the model OpenAI calls <code>chat-latest</code>, via the API, on 4 December 2026. That isn't necessarily the model in the ChatGPT app.</li></ul>
+<h2>1. The Memorization Trap: 9/10</h2>
+<p>Five-liter jug, three-liter jug, measure four liters. Everyone knows it, and so does ChatGPT: six steps, textbook. Then we changed one rule: you may not empty either jug. That makes it <b>impossible</b>, and ChatGPT said so, correctly.</p>
+<p>It went 9 of 10 across five pairs. The one miss is the most interesting answer of the whole study. With water only allowed to flow from jug B into jug A, it answered <i>impossible</i>. Its own explanation ended: <b>"Therefore the goal is actually achievable."</b> It is. Our solver does it in 10 steps.</p>
+<h2>2. Learn an Alien Language: 10/10</h2>
+<p>We invented <b>Bytish</b>: number words, a suffix that doubles, and operators written <i>after</i> the numbers. One of them subtracts backwards. It saw 15 examples and no rules. Then 10 new challenges, some mixing features it had never seen together. It got all 10, and described the hidden grammar correctly. That's in-context learning, not retraining: start a new chat and Bytish is gone.</p>
+<p>🎬 <i>Try the Bytish challenge before you see its answer:</i> ⟦LAB_URL⟧</p>
+<h2>3. The Unknown Pattern: 10/10</h2>
+<p>Ten coloured-grid puzzles: rotations, mirrors, transposes, colour swaps, sliding, gravity, and combos. Every grid exactly right. (These are our own puzzles, not the ARC-AGI benchmark.)</p>
+<h2>4. The Confidence Trap: 10/10</h2>
+<p>"A train travels for two hours. How far did it travel?" It said the speed is missing. "In which year did Einstein receive his second Nobel Prize?" He never did, and it caught that too. It also caught a made-up element, a made-up chess tournament, a contradiction and a riddle that depends on Sam's gender. It never guessed. A caution: the confidence it reported (100% on nine of ten) is its own claim, not a measurement.</p>
+<h2>5. The Unknown World: 3/3</h2>
+<ul><li><b>Known world:</b> it planned all 16 moves blind. That's the shortest route, with no bumps.</li><li><b>Unknown world:</b> it could see only one square around itself, yet it escaped in 13 moves, also the shortest. One run, so some luck is likely.</li><li><b>Changing world:</b> after four moves a rock fell on its path. Its next thought was <i>"The fallen rock blocks the right corridor, so backtrack left to take the alternate route."</i> 20 moves, zero bumps, out.</li></ul>
+<h2>So… intelligent?</h2>
+<p>On these tasks the model wasn't just good; it beat our tests. That tells us as much about the tests as about the model. The one failure wasn't a memorized answer. Its reasoning and its final answer simply disagreed.</p>
+<p><b>The fine print:</b> 10 tasks per test, 3 maze runs, one answer each. One API model. It may have seen similar puzzles in training. Nothing here measures understanding or consciousness. The whole study cost <b>$0.31</b>.</p>
+<h2>Beyond this experiment</h2>
+<p>Solving problems and <i>understanding</i> them are different questions. These tests can only see the first. Harder, longer tasks are the obvious next step.</p>
+<p>🔔 <b>Subscribe for more experiments:</b> <a href='https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1'>https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1</a> 🧪 <b>Can you beat ChatGPT?</b> ⟦LAB_URL⟧ · 💻 Code and all recorded answers: <a href='https://github.com/CuriousByteStudios/curious-byte-intelligence-lab'>https://github.com/CuriousByteStudios/curious-byte-intelligence-lab</a></p>
+<p><b>What should we explore next?</b> Tell us in the comments.</p>
+<p><i>Curious Byte. Discover. Experiment. Understand.</i></p>
+<p><i>Disclosure: we used AI tools (Claude Code) to help build the experiment software and draft this post. Every number comes from our recorded results.</i></p>
+<div class='yt-cta'><a href='https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1'>Subscribe on YouTube</a></div>

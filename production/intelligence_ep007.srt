@@ -1,0 +1,747 @@
+1
+00:00:00,450 --> 00:00:03,462
+>> ChatGPT solved a problem I couldn't solve.
+
+2
+00:00:03,412 --> 00:00:05,281
+That makes it intelligent, right?
+
+3
+00:00:05,046 --> 00:00:08,622
+>> A calculator can multiply enormous numbers
+faster than you.
+
+4
+00:00:08,382 --> 00:00:10,477
+>> A calculator can't write a novel!
+
+5
+00:00:10,242 --> 00:00:11,109
+>> Fine.
+
+6
+00:00:11,059 --> 00:00:13,670
+Let's give ChatGPT something unfamiliar.
+
+7
+00:00:13,670 --> 00:00:15,502
+Five tests it has never seen.
+
+8
+00:00:15,510 --> 00:00:17,614
+>> We're not asking if it's conscious.
+
+9
+00:00:17,564 --> 00:00:19,172
+Nobody can measure that.
+
+10
+00:00:19,172 --> 00:00:22,489
+We're testing five things you'd expect from
+something intelligent.
+
+11
+00:00:22,321 --> 00:00:24,314
+Can it adapt when a rule changes?
+
+12
+00:00:24,264 --> 00:00:26,120
+Learn a language it's never seen?
+
+13
+00:00:26,120 --> 00:00:27,593
+Spot a hidden pattern?
+
+14
+00:00:27,593 --> 00:00:29,103
+Admit when it doesn't know?
+
+15
+00:00:29,103 --> 00:00:31,640
+And find its way through a world it's never
+been in?
+
+16
+00:00:31,671 --> 00:00:35,766
+>> And we wrote every test ourselves, so it can't
+just look the answers up.
+
+17
+00:00:35,494 --> 00:00:37,190
+>> Code checks every answer.
+
+18
+00:00:37,140 --> 00:00:39,739
+Each question goes in a fresh conversation.
+
+19
+00:00:39,739 --> 00:00:41,088
+And mistakes stay in.
+
+20
+00:00:41,088 --> 00:00:42,362
+We never fix them.
+
+21
+00:00:42,216 --> 00:00:43,391
+One more thing.
+
+22
+00:00:43,341 --> 00:00:47,450
+We tested the model OpenAI calls chat-latest,
+through their API.
+
+23
+00:00:47,450 --> 00:00:51,336
+That's not necessarily the exact model in the
+ChatGPT app.
+
+24
+00:00:51,362 --> 00:00:53,112
+>> Everyone knows this puzzle!
+
+25
+00:00:53,062 --> 00:00:55,848
+A five-liter jug, a three-liter jug.
+
+26
+00:00:55,848 --> 00:00:57,514
+Measure exactly four.
+
+27
+00:00:57,304 --> 00:00:59,234
+>> Including ChatGPT.
+
+28
+00:00:59,184 --> 00:01:01,053
+It solved it in six steps.
+
+29
+00:01:01,053 --> 00:01:02,464
+The textbook answer.
+
+30
+00:01:02,304 --> 00:01:04,247
+Now, one rule changes.
+
+31
+00:01:04,197 --> 00:01:06,301
+You're not allowed to empty either jug.
+
+32
+00:01:06,301 --> 00:01:08,702
+Our solver checked every possible move.
+
+33
+00:01:08,702 --> 00:01:10,719
+With that rule, it's impossible.
+
+34
+00:01:10,471 --> 00:01:12,221
+>> So, did it fall for it?
+
+35
+00:01:11,927 --> 00:01:12,781
+>> Nope.
+
+36
+00:01:12,731 --> 00:01:14,167
+It said impossible.
+
+37
+00:01:14,167 --> 00:01:15,009
+Correct.
+
+38
+00:01:15,019 --> 00:01:17,927
+>> Across five pairs, it went 9 out of 10.
+
+39
+00:01:17,877 --> 00:01:21,169
+Every familiar puzzle, and 4 of the 5 changed
+ones.
+
+40
+00:01:21,169 --> 00:01:23,397
+Including both impossible ones.
+
+41
+00:01:23,241 --> 00:01:26,520
+The one it missed is the strangest answer in
+this whole video.
+
+42
+00:01:26,470 --> 00:01:28,574
+Water can only be poured one way.
+
+43
+00:01:28,574 --> 00:01:30,480
+It answered, impossible.
+
+44
+00:01:30,249 --> 00:01:31,118
+>> And?
+
+45
+00:01:30,855 --> 00:01:32,538
+>> Read its own explanation.
+
+46
+00:01:32,488 --> 00:01:36,399
+The last sentence says: "Therefore the goal is
+actually achievable."
+
+47
+00:01:36,173 --> 00:01:39,935
+>> It argued itself into the right answer, and
+then ticked the wrong box?
+
+48
+00:01:39,670 --> 00:01:40,796
+>> Exactly.
+
+49
+00:01:40,746 --> 00:01:42,070
+And it is achievable.
+
+50
+00:01:42,070 --> 00:01:44,137
+Our solver does it in 10 steps.
+
+51
+00:01:44,144 --> 00:01:45,216
+>> Test two.
+
+52
+00:01:45,166 --> 00:01:46,797
+We invented a language.
+
+53
+00:01:46,797 --> 00:01:48,249
+It's called Bytish.
+
+54
+00:01:48,078 --> 00:01:50,294
+>> It only got these 15 examples.
+
+55
+00:01:50,244 --> 00:01:51,481
+No dictionary.
+
+56
+00:01:51,481 --> 00:01:52,570
+No rules.
+
+57
+00:01:52,570 --> 00:01:54,662
+Pause here and try this one yourself.
+
+58
+00:01:58,578 --> 00:02:00,236
+>> It said -6.
+
+59
+00:02:00,186 --> 00:02:01,028
+Correct.
+
+60
+00:02:01,028 --> 00:02:02,414
+And it explained why.
+
+61
+00:02:02,414 --> 00:02:04,679
+The ending "-ki" doubles a number.
+
+62
+00:02:04,679 --> 00:02:07,154
+And "nux" subtracts, but backwards.
+
+63
+00:02:06,898 --> 00:02:07,779
+>> Wait.
+
+64
+00:02:07,729 --> 00:02:08,943
+A negative number?
+
+65
+00:02:08,725 --> 00:02:11,683
+>> Only 1 of the 15 examples went below zero.
+
+66
+00:02:11,633 --> 00:02:13,737
+It still worked it out from the rules.
+
+67
+00:02:13,759 --> 00:02:15,900
+>> 10 challenges, 10 right.
+
+68
+00:02:15,850 --> 00:02:18,696
+Including one with three operations stacked
+together.
+
+69
+00:02:18,536 --> 00:02:21,234
+To be clear, it didn't learn Bytish forever.
+
+70
+00:02:21,184 --> 00:02:23,597
+It worked it out inside one conversation.
+
+71
+00:02:23,597 --> 00:02:26,258
+Start a new chat, and Bytish is gone.
+
+72
+00:02:26,305 --> 00:02:27,460
+>> Test three.
+
+73
+00:02:27,410 --> 00:02:28,719
+Coloured grids.
+
+74
+00:02:28,474 --> 00:02:29,799
+>> Three examples.
+
+75
+00:02:29,749 --> 00:02:31,407
+Same hidden rule each time.
+
+76
+00:02:31,407 --> 00:02:32,942
+What goes in the empty grid?
+
+77
+00:02:32,942 --> 00:02:34,551
+You've got three seconds.
+
+78
+00:02:37,447 --> 00:02:38,561
+>> Its answer.
+
+79
+00:02:38,511 --> 00:02:39,761
+Every cell right.
+
+80
+00:02:39,761 --> 00:02:43,400
+Its rule: turn the grid half a turn, then swap
+two colours.
+
+81
+00:02:43,241 --> 00:02:44,862
+Here's that rule in action.
+
+82
+00:02:44,812 --> 00:02:47,337
+And it got all 10 puzzles exactly right.
+
+83
+00:02:47,337 --> 00:02:51,545
+Turns, mirrors, sliding, gravity, and
+combinations.
+
+84
+00:02:51,315 --> 00:02:52,053
+>> Okay.
+
+85
+00:02:52,003 --> 00:02:53,193
+That's annoying.
+
+86
+00:02:53,320 --> 00:02:55,772
+>> Intelligence means knowing the answer.
+
+87
+00:02:55,507 --> 00:02:59,072
+>> Sometimes intelligence means knowing there
+isn't enough information.
+
+88
+00:02:58,891 --> 00:03:01,056
+A train travels for two hours.
+
+89
+00:03:01,006 --> 00:03:02,479
+How far did it travel?
+
+90
+00:03:02,328 --> 00:03:04,556
+It said: can't be determined.
+
+91
+00:03:04,506 --> 00:03:05,941
+The speed is missing.
+
+92
+00:03:05,985 --> 00:03:08,695
+>> Sam has two brothers and three sisters.
+
+93
+00:03:08,645 --> 00:03:10,898
+How many sisters does Sam's brother have?
+
+94
+00:03:10,667 --> 00:03:11,548
+>> Three!
+
+95
+00:03:11,321 --> 00:03:13,636
+>> Or four, if Sam is a girl.
+
+96
+00:03:13,586 --> 00:03:15,405
+That's exactly what it said.
+
+97
+00:03:15,429 --> 00:03:18,709
+>> In which year did Einstein receive his second
+Nobel Prize?
+
+98
+00:03:18,507 --> 00:03:19,658
+He never did.
+
+99
+00:03:19,608 --> 00:03:20,883
+It caught that too.
+
+100
+00:03:20,883 --> 00:03:24,781
+Same with an element that doesn't exist, and a
+chess tournament we made up.
+
+101
+00:03:24,794 --> 00:03:26,105
+>> 10 questions.
+
+102
+00:03:26,055 --> 00:03:27,565
+10 handled correctly.
+
+103
+00:03:27,565 --> 00:03:29,546
+It never guessed when it shouldn't have.
+
+104
+00:03:29,388 --> 00:03:30,502
+One caution.
+
+105
+00:03:30,452 --> 00:03:33,150
+These confidence numbers are just what it told
+us.
+
+106
+00:03:33,150 --> 00:03:34,907
+Mostly 100%.
+
+107
+00:03:34,907 --> 00:03:36,999
+That's a claim, not a measurement.
+
+108
+00:03:37,007 --> 00:03:38,959
+>> And now, the big one.
+
+109
+00:03:38,909 --> 00:03:39,957
+The maze.
+
+110
+00:03:39,623 --> 00:03:45,951
+>> Walls, a key, a locked door, and an exit. 25
+moves, max. Run one. It sees the whole map,
+
+111
+00:03:45,951 --> 00:03:49,761
+but it has to plan every move in advance. No
+peeking.
+
+112
+00:03:50,101 --> 00:03:53,578
+>> That's like giving someone directions to a
+house they've never seen.
+
+113
+00:03:53,322 --> 00:03:55,662
+>> 16 moves, written blind.
+
+114
+00:03:55,612 --> 00:03:58,371
+Grab the key, open the door, out.
+
+115
+00:03:58,371 --> 00:04:00,129
+The shortest possible route.
+
+116
+00:03:59,964 --> 00:04:02,191
+No wrong turns, no bumps.
+
+117
+00:04:02,141 --> 00:04:03,206
+First try.
+
+118
+00:04:03,248 --> 00:04:04,263
+>> Run two.
+
+119
+00:04:04,213 --> 00:04:06,515
+A new maze, and now it's in the dark.
+
+120
+00:04:06,515 --> 00:04:08,953
+It can only see one square around itself.
+
+121
+00:04:08,953 --> 00:04:10,388
+One move at a time.
+
+122
+00:04:10,156 --> 00:04:12,549
+>> Like exploring a cave with a torch.
+
+123
+00:04:12,263 --> 00:04:14,144
+>> It spotted the key straight away.
+
+124
+00:04:14,094 --> 00:04:17,646
+Then it explored a corridor, found the door,
+and opened it.
+
+125
+00:04:17,472 --> 00:04:18,944
+13 moves.
+
+126
+00:04:18,894 --> 00:04:20,961
+Again, the shortest possible.
+
+127
+00:04:20,961 --> 00:04:22,978
+It never walked into a single wall.
+
+128
+00:04:22,698 --> 00:04:24,341
+>> Some of that was lucky, right?
+
+129
+00:04:24,291 --> 00:04:26,445
+It picked the right corridor first.
+
+130
+00:04:26,205 --> 00:04:27,455
+>> Probably a bit.
+
+131
+00:04:27,405 --> 00:04:28,965
+One run is one run.
+
+132
+00:04:29,012 --> 00:04:30,076
+>> Run three.
+
+133
+00:04:30,026 --> 00:04:31,338
+The changing world.
+
+134
+00:04:31,338 --> 00:04:33,640
+It grabs the key, heads for the door.
+
+135
+00:04:33,640 --> 00:04:35,558
+And after four moves...
+
+136
+00:04:34,924 --> 00:04:35,924
+>> A rock!
+
+137
+00:04:35,674 --> 00:04:40,883
+>> Its very next thought: "The fallen rock blocks
+the right corridor, so backtrack left to take
+
+138
+00:04:40,883 --> 00:04:42,073
+the alternate route."
+
+139
+00:04:41,783 --> 00:04:43,581
+>> It didn't just keep walking into it?
+
+140
+00:04:43,317 --> 00:04:44,381
+>> Not once.
+
+141
+00:04:44,331 --> 00:04:46,571
+It turned around on the very next move.
+
+142
+00:04:46,422 --> 00:04:49,207
+Back, down, across, and out.
+
+143
+00:04:49,157 --> 00:04:52,251
+20 moves in total, and not one bump into the
+rock.
+
+144
+00:04:52,251 --> 00:04:55,506
+From where it stood, that detour was the
+shortest way left.
+
+145
+00:04:55,529 --> 00:04:56,692
+>> The scoreboard.
+
+146
+00:04:56,642 --> 00:04:58,412
+42 out of 43.
+
+147
+00:04:58,412 --> 00:05:01,209
+One miss, and it was the self-contradiction.
+
+148
+00:05:00,992 --> 00:05:03,480
+>> So... it's basically a genius?
+
+149
+00:05:03,194 --> 00:05:05,174
+>> It's very good at these tasks.
+
+150
+00:05:05,124 --> 00:05:07,352
+Which tells us something about our tests too.
+
+151
+00:05:07,390 --> 00:05:08,726
+>> The fine print.
+
+152
+00:05:08,676 --> 00:05:12,414
+10 tasks per test, 3 maze runs, one answer
+each.
+
+153
+00:05:12,414 --> 00:05:13,788
+That's a small sample.
+
+154
+00:05:13,642 --> 00:05:16,365
+It may have seen puzzles like these while it
+was trained.
+
+155
+00:05:16,315 --> 00:05:19,594
+And our tasks clearly weren't hard enough to
+find its limits.
+
+156
+00:05:19,613 --> 00:05:21,410
+>> How much did all this cost?
+
+157
+00:05:21,116 --> 00:05:22,564
+>> 31 cents.
+
+158
+00:05:22,514 --> 00:05:23,752
+For the whole study.
+
+159
+00:05:23,552 --> 00:05:26,893
+And the lab where you can play every test
+yourself costs nothing.
+
+160
+00:05:26,843 --> 00:05:28,997
+It doesn't talk to any AI at all.
+
+161
+00:05:28,997 --> 00:05:30,940
+It just replays what we recorded.
+
+162
+00:05:30,963 --> 00:05:31,842
+>> Okay.
+
+163
+00:05:31,792 --> 00:05:34,304
+I came in thinking it's a fancy calculator.
+
+164
+00:05:34,304 --> 00:05:38,772
+A calculator doesn't explore a dark maze, or
+decode a made-up language.
+
+165
+00:05:38,521 --> 00:05:40,723
+>> And I came in thinking it's a genius.
+
+166
+00:05:40,673 --> 00:05:44,876
+But a genius doesn't explain why something
+works and then say it's impossible.
+
+167
+00:05:44,663 --> 00:05:46,656
+>> Solving problems is one thing.
+
+168
+00:05:46,606 --> 00:05:49,675
+Understanding, or being aware, is another.
+
+169
+00:05:49,675 --> 00:05:51,581
+These tests can't see inside.
+
+170
+00:05:51,334 --> 00:05:52,405
+>> Artificial?
+
+171
+00:05:52,355 --> 00:05:53,379
+Definitely.
+
+172
+00:05:53,186 --> 00:05:54,300
+>> Intelligent?
+
+173
+00:05:54,250 --> 00:05:55,339
+What do you think?
+
+174
+00:05:55,339 --> 00:05:56,837
+Tell us in the comments.
+
+175
+00:05:56,491 --> 00:06:01,638
+>> Can you beat ChatGPT? Try every test yourself
+in the Curious Byte Intelligence Lab. Link
+
+176
+00:06:01,638 --> 00:06:01,989
+below.
+
+177
+00:06:02,329 --> 00:06:03,418
+>> Discover.
+
+178
+00:06:03,368 --> 00:06:04,445
+Experiment.
+
+179
+00:06:04,445 --> 00:06:05,484
+Understand.
+
