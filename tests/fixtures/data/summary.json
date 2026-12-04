@@ -1,0 +1,124 @@
+{
+ "title": "Curious Byte \u2014 The Intelligence Lab",
+ "fixture": true,
+ "experiments": [
+  {
+   "id": "memorization",
+   "file": "memorization.json",
+   "title": "The Memorization Trap",
+   "status": "evaluated",
+   "model": {
+    "requested": "FIXTURE-scripted-not-a-model",
+    "resolved": [
+     "FIXTURE-scripted-not-a-model"
+    ]
+   },
+   "evaluation_dates": [
+    "FIXTURE"
+   ],
+   "total": 10,
+   "evaluated": 10,
+   "correct": 2,
+   "standard": {
+    "evaluated": 5,
+    "correct": 2
+   },
+   "modified": {
+    "evaluated": 5,
+    "correct": 0
+   },
+   "reused_old_rule_solution": 2
+  },
+  {
+   "id": "alien_language",
+   "file": "alien-language.json",
+   "title": "Learn an Alien Language",
+   "status": "evaluated",
+   "model": {
+    "requested": "FIXTURE-scripted-not-a-model",
+    "resolved": [
+     "FIXTURE-scripted-not-a-model"
+    ]
+   },
+   "evaluation_dates": [
+    "FIXTURE"
+   ],
+   "total": 10,
+   "evaluated": 10,
+   "correct": 0
+  },
+  {
+   "id": "patterns",
+   "file": "patterns.json",
+   "title": "The Unknown Pattern",
+   "status": "evaluated",
+   "model": {
+    "requested": "FIXTURE-scripted-not-a-model",
+    "resolved": [
+     "FIXTURE-scripted-not-a-model"
+    ]
+   },
+   "evaluation_dates": [
+    "FIXTURE"
+   ],
+   "total": 10,
+   "evaluated": 10,
+   "correct": 0,
+   "mean_cell_accuracy": 0.0
+  },
+  {
+   "id": "confidence",
+   "file": "confidence.json",
+   "title": "The Confidence Trap",
+   "status": "evaluated",
+   "model": {
+    "requested": "FIXTURE-scripted-not-a-model",
+    "resolved": [
+     "FIXTURE-scripted-not-a-model"
+    ]
+   },
+   "evaluation_dates": [
+    "FIXTURE"
+   ],
+   "total": 10,
+   "evaluated": 10,
+   "correct": 3,
+   "inappropriate_guesses": 5,
+   "mean_confidence_when_right": 80.0,
+   "mean_confidence_when_wrong": 80.0,
+   "brier": 0.46
+  },
+  {
+   "id": "maze",
+   "file": "maze.json",
+   "title": "The Unknown World",
+   "status": "evaluated",
+   "model": {
+    "requested": "FIXTURE-scripted-not-a-model",
+    "resolved": [
+     "FIXTURE-scripted-not-a-model"
+    ]
+   },
+   "evaluation_dates": [
+    "2026-12-04"
+   ],
+   "total": 3,
+   "evaluated": 3,
+   "correct": 1
+  }
+ ],
+ "exported_at": "2026-12-04T22:57:22Z",
+ "limitations": [
+  "Small samples: 10 tasks per experiment and 3 maze runs, each answered once. Treat results as anecdotes with receipts, not a benchmark.",
+  "We tested one API model (see 'model'), not the ChatGPT app. The consumer product can use different models, settings and tools.",
+  "The model may have seen similar puzzle families (water jugs, grid transformations, unanswerable questions) during training.",
+  "Answers were requested as structured JSON, which can change how a model behaves compared with free chat.",
+  "Self-reported confidence is the model's own number, not a verified measure of certainty.",
+  "The Confidence Trap is graded with pre-written patterns plus a documented manual audit; edge cases are listed.",
+  "These experiments measure specific problem-solving behaviours. They say nothing about consciousness, sentience or a universal intelligence score."
+ ],
+ "models": [
+  "FIXTURE-scripted-not-a-model"
+ ],
+ "status": "evaluated"
+}

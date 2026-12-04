@@ -1,0 +1,63 @@
+{
+ "modules_fixture": {
+  "requests": 17,
+  "hosts": [
+   "127.0.0.1:8782"
+  ],
+  "console_errors": [],
+  "ai_views": {
+   "jugs_ai": "\u2717 Wrong\nThe AI's recorded answer\n\nIt said: solvable, in 6 steps\n\nFILL A \u2717 rule v",
+   "bytish_ai": "\u2717 Wrong\nThe AI answered 7 \u00b7 correct answer: -6\nFIXTURE\nModel: FIXTURE-scripted-n",
+   "patterns_ai": ".\nThe AI's answer \u2717 Wrong\nWrong grid size.\nRule it found: FIXTURE\nModel: FIXTURE-scripted-not-a-model \u00b7 recorded FIXTURE",
+   "confidence_ai": "\u2713 Correct\nSpotted the problem\n\nAnswer: FIXTURE answer\n\nEnough information? No, i",
+   "maze_ai": "action 0 / 25"
+  },
+  "key_in_env": false
+ },
+ "modules_real": {
+  "requests": 17,
+  "hosts": [
+   "127.0.0.1:8781"
+  ],
+  "console_errors": [],
+  "ai_views": {
+   "jugs_ai": "Not Evaluated. The AI hasn't taken this test yet. No recorded result exists for ",
+   "bytish_ai": "Not Evaluated. The AI hasn't taken this test yet. No recorded result exists for ",
+   "patterns_ai": "AI hasn't taken this test yet. No recorded result exists for this task yet. We never fill the gap with a made-up answer.",
+   "confidence_ai": "Not Evaluated. The AI hasn't taken this test yet. No recorded result exists for ",
+   "maze_ai": "Not Evaluated"
+  },
+  "key_in_env": false
+ },
+ "links": {
+  "internal": 14,
+  "external": [
+   "https://curiousbytestudios.blogspot.com/",
+   "https://github.com/CuriousByteStudios/curious-byte-intelligence-lab",
+   "https://medium.com/@studio.curiousbyte",
+   "https://www.instagram.com/curiousbytestudios/",
+   "https://www.youtube.com/@CuriousByteStudios",
+   "https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1"
+  ]
+ },
+ "missing_data": "ok",
+ "recording_mode": "ok",
+ "responsive": {
+  "desktop": {
+   "scrollWidth": 1440,
+   "errors": []
+  },
+  "laptop": {
+   "scrollWidth": 1280,
+   "errors": []
+  },
+  "tablet": {
+   "scrollWidth": 820,
+   "errors": []
+  },
+  "mobile": {
+   "scrollWidth": 390,
+   "errors": []
+  }
+ }
+}

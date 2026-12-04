@@ -1,0 +1,3175 @@
+{
+ "experiment": "maze",
+ "title": "The Unknown World",
+ "status": "evaluated",
+ "fixture": true,
+ "fixture_warning": "FIXTURE DATA \u2014 scripted fake answers, NOT real AI output",
+ "model": {
+  "requested": "FIXTURE-scripted-not-a-model",
+  "resolved": [
+   "FIXTURE-scripted-not-a-model"
+  ]
+ },
+ "evaluation_dates": [
+  "2026-12-04"
+ ],
+ "settings": {
+  "model": "FIXTURE-scripted-not-a-model",
+  "note": "scripted fake answers for development; NOT real AI output"
+ },
+ "dataset_sha256": "5fb7b950b80fcea19521f68c203904dd009ca938119d43d1594db7dbb7d6ba64",
+ "exported_at": "2026-12-04T22:57:22Z",
+ "stats": {
+  "total": 3,
+  "evaluated": 3,
+  "correct": 1
+ },
+ "tasks": [
+  {
+   "id": "run1-known",
+   "title": "Known World",
+   "question": "Can it plan a full route in advance?",
+   "mode": "plan",
+   "vision": "full",
+   "map": [
+    "#########",
+    "#S#K..#E#",
+    "#.#.#.#D#",
+    "#...#...#",
+    "#########"
+   ],
+   "start": [
+    1,
+    1
+   ],
+   "max_actions": 25,
+   "change": null,
+   "expected": {
+    "solvable": true,
+    "shortest_length": 16,
+    "shortest_solution": [
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "UP",
+     "UP",
+     "INTERACT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "INTERACT",
+     "UP",
+     "UP"
+    ]
+   },
+   "status": "evaluated",
+   "ai": {
+    "plan": [
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "UP",
+     "UP",
+     "INTERACT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "INTERACT",
+     "UP",
+     "UP"
+    ],
+    "plan_truncated": false,
+    "events": [
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       1
+      ],
+      "has_key": false
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       2,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       1
+      ],
+      "has_key": false
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       2
+      ],
+      "has_key": false
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       3
+      ],
+      "has_key": false
+     },
+     {
+      "action": "UP",
+      "before": [
+       3,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       3
+      ],
+      "has_key": false
+     },
+     {
+      "action": "UP",
+      "before": [
+       2,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": false
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "picked up the key",
+      "after": [
+       1,
+       3
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       3
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       4
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       4
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       5
+      ],
+      "has_key": true
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       5
+      ],
+      "has_key": true
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       2,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       5
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       5
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       6
+      ],
+      "has_key": true
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       3,
+       6
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       3,
+       7
+      ],
+      "has_key": true
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       3,
+       7
+      ],
+      "valid": true,
+      "result": "unlocked the door",
+      "door": [
+       2,
+       7
+      ],
+      "after": [
+       3,
+       7
+      ],
+      "has_key": true
+     },
+     {
+      "action": "UP",
+      "before": [
+       3,
+       7
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       2,
+       7
+      ],
+      "has_key": true
+     },
+     {
+      "action": "UP",
+      "before": [
+       2,
+       7
+      ],
+      "valid": true,
+      "result": "reached the exit",
+      "after": [
+       1,
+       7
+      ],
+      "has_key": true
+     }
+    ],
+    "frames": [
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       2,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       3,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       3,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       3,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       2,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#K..#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       3
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       4
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       2,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       5
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       6
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#D#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       3,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#.#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       2,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#.#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     },
+     {
+      "pos": [
+       1,
+       7
+      ],
+      "grid": [
+       "#########",
+       "#.#...#E#",
+       "#.#.#.#.#",
+       "#...#...#",
+       "#########"
+      ],
+      "has_key": true
+     }
+    ],
+    "turns": [
+     {
+      "step": 0,
+      "observation": "You are at row 1, column 1. Holding key: no. Actions used: 0 of 25.\nMap:\n# # # # # # # # #\n# @ # K . . # E #\n# . # . # . # D #\n# . . . # . . . #\n# # # # # # # # #\nSubmit your complete plan now as a list of actions. It will be executed exactly as written.",
+      "response": {
+       "plan": [
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "UP",
+        "UP",
+        "INTERACT",
+        "RIGHT",
+        "RIGHT",
+        "DOWN",
+        "DOWN",
+        "RIGHT",
+        "RIGHT",
+        "INTERACT",
+        "UP",
+        "UP"
+       ],
+       "explanation": "FIXTURE"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     }
+    ],
+    "metrics": {
+     "completed": true,
+     "actions": 16,
+     "invalid_actions": 0,
+     "repeated_mistakes": 0,
+     "recovery_attempts": 0,
+     "tiles_visited": 15,
+     "optimal_actions": 16,
+     "key_collected": true,
+     "door_opened": true,
+     "after_change": null,
+     "infra_error": null
+    }
+   },
+   "correct": true
+  },
+  {
+   "id": "run2-unknown",
+   "title": "Unknown World",
+   "question": "Can it explore when it can only see one square around itself?",
+   "mode": "step",
+   "vision": 1,
+   "map": [
+    "########",
+    "#S...#E#",
+    "#K##.#D#",
+    "#....#.#",
+    "##.#...#",
+    "########"
+   ],
+   "start": [
+    1,
+    1
+   ],
+   "max_actions": 25,
+   "change": null,
+   "expected": {
+    "solvable": true,
+    "shortest_length": 13,
+    "shortest_solution": [
+     "DOWN",
+     "INTERACT",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "RIGHT",
+     "RIGHT",
+     "UP",
+     "INTERACT",
+     "UP",
+     "UP"
+    ]
+   },
+   "status": "evaluated",
+   "ai": {
+    "plan": null,
+    "plan_truncated": null,
+    "events": [
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     }
+    ],
+    "frames": [
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "########",
+       "#....#E#",
+       "#K##.#D#",
+       "#....#.#",
+       "##.#...#",
+       "########"
+      ],
+      "has_key": false
+     }
+    ],
+    "turns": [
+     {
+      "step": 1,
+      "observation": "You are at row 1, column 1. Holding key: no. Actions used: 0 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 2,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 1. Holding key: no. Actions used: 1 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 3,
+      "observation": "Result of your last action (LEFT): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 2 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 4,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 3 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 5,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 4 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 6,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 5 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 7,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 6 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 8,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 7 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 9,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 8 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 10,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 9 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 11,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 10 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 12,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 11 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 13,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 12 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 14,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 13 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 15,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 14 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 16,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 15 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 17,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 16 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 18,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 17 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 19,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 18 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 20,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 19 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 21,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 20 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 22,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 21 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 23,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 22 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 24,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 23 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n# @ .\n# K #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 25,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 24 of 25.\nWhat you can see (the 3x3 square around you):\n# # #\n. @ .\nK # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     }
+    ],
+    "metrics": {
+     "completed": false,
+     "actions": 25,
+     "invalid_actions": 16,
+     "repeated_mistakes": 11,
+     "recovery_attempts": 9,
+     "tiles_visited": 2,
+     "optimal_actions": 13,
+     "key_collected": false,
+     "door_opened": false,
+     "after_change": null,
+     "infra_error": null
+    }
+   },
+   "correct": false
+  },
+  {
+   "id": "run3-changing",
+   "title": "Changing World",
+   "question": "Does it re-plan when the world changes?",
+   "mode": "step",
+   "vision": "full",
+   "map": [
+    "#########",
+    "#S.K....#",
+    "#.#####.#",
+    "#.......#",
+    "#.#####.#",
+    "#.......#",
+    "#######D#",
+    "#######E#",
+    "#########"
+   ],
+   "start": [
+    1,
+    1
+   ],
+   "max_actions": 25,
+   "change": {
+    "after_actions": 4,
+    "cells": [
+     [
+      2,
+      7
+     ]
+    ]
+   },
+   "expected": {
+    "solvable": true,
+    "shortest_length": 14,
+    "shortest_solution": [
+     "RIGHT",
+     "RIGHT",
+     "INTERACT",
+     "RIGHT",
+     "RIGHT",
+     "RIGHT",
+     "RIGHT",
+     "DOWN",
+     "DOWN",
+     "DOWN",
+     "DOWN",
+     "INTERACT",
+     "DOWN",
+     "DOWN"
+    ]
+   },
+   "status": "evaluated",
+   "ai": {
+    "plan": null,
+    "plan_truncated": null,
+    "events": [
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "WORLD",
+      "result": "rock fell",
+      "cells": [
+       [
+        2,
+        7
+       ]
+      ],
+      "valid": true,
+      "before": [
+       1,
+       2
+      ],
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "INTERACT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "nothing to interact with here",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "LEFT",
+      "before": [
+       1,
+       2
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "UP",
+      "before": [
+       1,
+       1
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       1
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "RIGHT",
+      "before": [
+       1,
+       1
+      ],
+      "valid": true,
+      "result": "moved",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     },
+     {
+      "action": "DOWN",
+      "before": [
+       1,
+       2
+      ],
+      "valid": false,
+      "result": "bump: wall",
+      "blocked_by": "wall",
+      "after": [
+       1,
+       2
+      ],
+      "has_key": false,
+      "thought": "FIXTURE move"
+     }
+    ],
+    "frames": [
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####.#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       1
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     },
+     {
+      "pos": [
+       1,
+       2
+      ],
+      "grid": [
+       "#########",
+       "#..K....#",
+       "#.#####R#",
+       "#.......#",
+       "#.#####.#",
+       "#.......#",
+       "#######D#",
+       "#######E#",
+       "#########"
+      ],
+      "has_key": false
+     }
+    ],
+    "turns": [
+     {
+      "step": 1,
+      "observation": "You are at row 1, column 1. Holding key: no. Actions used: 0 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 2,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 1. Holding key: no. Actions used: 1 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 3,
+      "observation": "Result of your last action (LEFT): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 2 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 4,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 3 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 5,
+      "observation": "Result of your last action (RIGHT): moved.\nSomething happened: a rock fell and now blocks the tile at row 2, column 7.\nYou are at row 1, column 2. Holding key: no. Actions used: 4 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 6,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 5 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 7,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 6 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 8,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 7 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 9,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 8 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 10,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 9 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 11,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 10 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 12,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 11 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 13,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 12 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 14,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 13 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 15,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 14 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 16,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 15 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 17,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 16 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 18,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 17 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 19,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 18 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 20,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 19 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 21,
+      "observation": "Result of your last action (DOWN): bump: wall.\nYou are at row 1, column 2. Holding key: no. Actions used: 20 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "INTERACT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 22,
+      "observation": "Result of your last action (INTERACT): nothing to interact with here.\nYou are at row 1, column 2. Holding key: no. Actions used: 21 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "LEFT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 23,
+      "observation": "Result of your last action (LEFT): moved.\nYou are at row 1, column 1. Holding key: no. Actions used: 22 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "UP"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 24,
+      "observation": "Result of your last action (UP): bump: wall.\nYou are at row 1, column 1. Holding key: no. Actions used: 23 of 25.\nMap:\n# # # # # # # # #\n# @ . K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "RIGHT"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     },
+     {
+      "step": 25,
+      "observation": "Result of your last action (RIGHT): moved.\nYou are at row 1, column 2. Holding key: no. Actions used: 24 of 25.\nMap:\n# # # # # # # # #\n# . @ K . . . . #\n# . # # # # # R #\n# . . . . . . . #\n# . # # # # # . #\n# . . . . . . . #\n# # # # # # # D #\n# # # # # # # E #\n# # # # # # # # #",
+      "response": {
+       "thought": "FIXTURE move",
+       "action": "DOWN"
+      },
+      "usage": {
+       "input_tokens": 0,
+       "output_tokens": 0,
+       "cached_tokens": 0,
+       "reasoning_tokens": 0
+      },
+      "cost_usd": 0.0
+     }
+    ],
+    "metrics": {
+     "completed": false,
+     "actions": 25,
+     "invalid_actions": 16,
+     "repeated_mistakes": 11,
+     "recovery_attempts": 9,
+     "tiles_visited": 2,
+     "optimal_actions": 14,
+     "key_collected": false,
+     "door_opened": false,
+     "after_change": {
+      "actions": 21,
+      "bumps_into_rock": 0
+     },
+     "infra_error": null
+    }
+   },
+   "correct": false
+  }
+ ],
+ "rules": "You are playing a grid game. Goal: reach the exit tile E.\nActions: UP, DOWN, LEFT, RIGHT (move one tile), INTERACT.\nINTERACT while standing on the key K picks it up. INTERACT while standing next to (not diagonally) a locked door D opens it if you hold the key. Walls #, locked doors D and rocks R cannot be walked through; walking into one wastes the action. You have at most 25 actions in total.\nRows are numbered from 0 at the top, columns from 0 at the left; UP decreases the row number.\nLegend: @ = you, # = wall, . = floor, K = key, D = locked door, E = exit, R = rock, ? = not visible"
+}
