@@ -1,0 +1,53 @@
+1
+00:00:00,450 --> 00:00:02,129
+>> We invented a language.
+
+2
+00:00:02,079 --> 00:00:04,257
+Can you crack it before ChatGPT?
+
+3
+00:00:04,334 --> 00:00:05,856
+>> 15 examples.
+
+4
+00:00:05,806 --> 00:00:07,044
+No dictionary.
+
+5
+00:00:07,044 --> 00:00:08,294
+What does this one mean?
+
+6
+00:00:08,294 --> 00:00:09,247
+Pause now.
+
+7
+00:00:12,657 --> 00:00:15,095
+>> ChatGPT said -6.
+
+8
+00:00:15,045 --> 00:00:15,887
+Correct.
+
+9
+00:00:15,731 --> 00:00:17,637
+The ending "-ki" doubles a number.
+
+10
+00:00:17,587 --> 00:00:20,062
+And "nux" subtracts, but backwards.
+
+11
+00:00:19,831 --> 00:00:21,997
+>> It got that from 15 examples?
+
+12
+00:00:21,994 --> 00:00:23,182
+>> 10 out of 10.
+
+13
+00:00:23,132 --> 00:00:25,793
+Try them all yourself, link in the
+description.
+

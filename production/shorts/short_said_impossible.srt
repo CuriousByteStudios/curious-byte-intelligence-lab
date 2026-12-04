@@ -1,0 +1,62 @@
+1
+00:00:00,450 --> 00:00:02,760
+>> Everyone knows the water jug puzzle.
+
+2
+00:00:02,710 --> 00:00:04,519
+Including ChatGPT.
+
+3
+00:00:04,320 --> 00:00:06,065
+>> So we changed one rule.
+
+4
+00:00:06,015 --> 00:00:07,178
+Did it notice?
+
+5
+00:00:07,192 --> 00:00:08,739
+>> No emptying allowed.
+
+6
+00:00:08,689 --> 00:00:10,781
+Our solver says that's impossible.
+
+7
+00:00:10,781 --> 00:00:13,256
+ChatGPT said impossible too.
+
+8
+00:00:13,256 --> 00:00:14,098
+Correct.
+
+9
+00:00:14,111 --> 00:00:16,859
+>> But here, water can only be poured one way.
+
+10
+00:00:16,809 --> 00:00:18,665
+It answered: impossible.
+
+11
+00:00:18,509 --> 00:00:23,027
+Then its own explanation ended with:
+"Therefore the goal is actually achievable."
+
+12
+00:00:22,759 --> 00:00:25,736
+>> It argued for the right answer, and ticked the
+wrong box?
+
+13
+00:00:25,476 --> 00:00:27,592
+>> Our solver does it in 10 steps.
+
+14
+00:00:27,561 --> 00:00:29,144
+>> 9 out of 10 overall.
+
+15
+00:00:29,094 --> 00:00:31,094
+Full experiment on the channel.
+
