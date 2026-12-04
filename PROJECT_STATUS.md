@@ -14,10 +14,8 @@ Every API request returns `429 insufficient_quota / credit_balance_exhausted` ("
   ```
   Then do the result-dependent work below (video, Shorts, promotion).
 
-## ⛔ Blocker: no write access to the GitHub repo
-Both GitHub accounts logged in on this machine have **READ** permission on `CuriousByteStudios/curious-byte-intelligence-lab`.
-Work is committed locally on `main`. Unblock: grant one of them Write access (or push from an org account): `git push origin main`.
-Render deployment depends on the push, because Render deploys from GitHub. No Render CLI or credentials exist here.
+## ✅ Resolved: GitHub access
+Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the next step (see README → Deploy).
 
 ## Done ✅
 | Area | Deliverable |
@@ -33,7 +31,7 @@ Render deployment depends on the push, because Render deploys from GitHub. No Re
 - Actual AI evaluations, the results JSON, the summary of findings, and the cost of the real run.
 - Main episode MP4, 3 Shorts, subtitle files, chapters: the narration has to describe real findings.
 - YouTube description, pinned comment, Instagram captions, Blogger/Medium/DEV articles: these depend on the findings (`promotion/README.md`).
-- GitHub push and Render deployment (access blocker above). Post-deploy live verification is pending.
+- Render deployment and the live check after deployment are still pending.
 
 ## Cost report
 | Item | Value |
