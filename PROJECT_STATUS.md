@@ -16,12 +16,14 @@ Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the n
 | Website | `public/`: single static page, 5 interactive challenges (jug simulator, Bytish guessing + decoder-ring stack animation, grid editor + animated transform, confidence gauges + calibration panel, playable maze incl. fog and falling rock), AI-replay controls, scoreboard (in-memory only), Not Evaluated states, fixture banner, recording mode, responsive, CSP `connect-src 'self'`, self-hosted fonts, Byte & Logic art |
 | Deploy config | `render.yaml` (static, `rootDir: public`, no env vars, security headers). Verified against Render's Blueprint spec. |
 | Tests | `tests/test_research.py`: 37 tests pass. `tests/test_site.py`: 7 Playwright tests pass, including the **mandatory API-independence test** (key removed from the environment, all 5 modules completed, only 127.0.0.1 requests, no SDK/key prompt, no console errors) on real data and on fixtures; missing-data handling; responsive at 4 viewports; recording mode; links. All 6 external links resolve (Medium answers bots with 403; treated as bot-walled). `tests/secret_scan.py` is clean. |
-| Production | 3 thumbnail concepts (`production/thumbnails/`, from real dataset visuals, no results revealed); storyboard + script drafts with explicit `⟦RESULT⟧` slots; Playwright recording tool (`production/record.py`, refuses fixture data); README screenshots |
+| Production | Main episode: `curious-byte/episodes/episode-007-intelligence-lab/renders/intelligence_ep007.mp4` (1920×1080, 6:08). Narration comes from the audited results; visuals are captures of the lab replaying real data; evidence is in that folder's `research.md`. 3 vertical Shorts: `curious-byte/shorts/ep007-{said-impossible,bytish,rock}/renders/` (1080×1920, 26–32 s). Captions `production/intelligence_ep007.srt`, chapters `production/chapters.txt`, final `production/script.md` + `production/storyboard.md`, 3 thumbnails in `production/thumbnails/`. Video files stay out of git (size). |
+| Promotion | `promotion/`: YouTube title/description/chapters/tags + pinned comment, 3 Instagram captions, Medium article, Blogger HTML, DEV article. Placeholders `⟦EPISODE_URL⟧` / `⟦LAB_URL⟧` stay until those URLs exist. **Nothing has been published.** |
 
-## Not done ❌ (blocked by missing results, so nothing is faked)
-- Main episode MP4, 3 Shorts, subtitle files, chapters: the narration has to describe real findings.
-- YouTube description, pinned comment, Instagram captions, Blogger/Medium/DEV articles: these depend on the findings (`promotion/README.md`).
-- Render deployment and the live check after deployment are still pending.
+## Remaining (needs the owner)
+1. **Render:** Dashboard → New → Blueprint → this repo → Apply (static site from `public/`, no env vars). Then: `env -u OPENAI_API_KEY python3 tests/live_check.py https://<site>.onrender.com`.
+2. Replace `⟦LAB_URL⟧` in `promotion/` once Render gives the URL. After the video is published, set `⟦EPISODE_URL⟧` and `CONFIG.EPISODE_URL` in `public/app.js`.
+3. Upload the video, Shorts, SRT and thumbnail; publish the articles. (Publishing was not authorized for automation.)
+4. Optional: revoke the temporary API key `curious-byte-temp` (it expires 2026-12-05; no further API calls are needed).
 
 ## Cost report
 | Item | Value |
