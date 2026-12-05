@@ -3,7 +3,7 @@
 **Can You Beat ChatGPT?** Five experiments. Real results. You decide.
 
 Companion project to the Curious Byte episode **"ChatGPT: Artificial? Definitely. Intelligent? Let's Find Out."**
-🧪 **Play it:** https://curious-byte-intelligence-lab.onrender.com · ▶️ Episode: *link added after publication* · 🔔 [Subscribe on YouTube](https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1)
+🧪 **Play it:** https://curious-byte-intelligence-lab.onrender.com · ▶️ [Watch the episode](https://youtu.be/SoO1sipveGI) · 🔔 [Subscribe on YouTube](https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1) · 📷 [Instagram](https://www.instagram.com/curiousbyte.studios/)
 
 ![The Intelligence Lab](docs/screenshots/hero.png)
 
