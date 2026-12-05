@@ -1,8 +1,7 @@
 ---
 title: "Testing an LLM on tasks it can't have memorized: solvers, frozen datasets and a $0.31 budget"
-published: false
+published: true
 tags: ai, python, testing, javascript
-canonical_url: ⟦BLOGGER_URL_OR_REMOVE⟧
 ---
 
 We wanted to ask whether ChatGPT is "intelligent" without settling it by opinion. So we built five small
