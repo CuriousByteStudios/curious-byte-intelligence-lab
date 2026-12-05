@@ -32,7 +32,7 @@ them subtracts backwards. It saw 15 examples and no rules. Then 10 new challenge
 never seen together. It got all 10, and described the hidden grammar correctly. That's in-context learning, not
 retraining: start a new chat and Bytish is gone.
 
-🎬 *Try the Bytish challenge before you see its answer:* ⟦LAB_URL⟧
+🎬 *Try the Bytish challenge before you see its answer:* https://curious-byte-intelligence-lab.onrender.com
 
 ## 3. The Unknown Pattern: 10/10
 Ten coloured-grid puzzles: rotations, mirrors, transposes, colour swaps, sliding, gravity, and combos. Every grid
@@ -62,7 +62,7 @@ Solving problems and *understanding* them are different questions. These tests c
 Harder, longer tasks are the obvious next step.
 
 🔔 **Subscribe for more experiments:** https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1
-🧪 **Can you beat ChatGPT?** ⟦LAB_URL⟧ · 💻 Code and all recorded answers: https://github.com/CuriousByteStudios/curious-byte-intelligence-lab
+🧪 **Can you beat ChatGPT?** https://curious-byte-intelligence-lab.onrender.com · 💻 Code and all recorded answers: https://github.com/CuriousByteStudios/curious-byte-intelligence-lab
 
 **What should we explore next?** Tell us in the comments.
 

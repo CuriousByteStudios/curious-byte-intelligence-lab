@@ -3,7 +3,7 @@
 **Can You Beat ChatGPT?** Five experiments. Real results. You decide.
 
 Companion project to the Curious Byte episode **"ChatGPT: Artificial? Definitely. Intelligent? Let's Find Out."**
-▶️ Episode: *link added after publication* · 🔔 [Subscribe on YouTube](https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1)
+🧪 **Play it:** https://curious-byte-intelligence-lab.onrender.com · ▶️ Episode: *link added after publication* · 🔔 [Subscribe on YouTube](https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1)
 
 ![The Intelligence Lab](docs/screenshots/hero.png)
 
@@ -101,6 +101,8 @@ python3 tests/secret_scan.py                       # run before every commit (pu
 ```
 
 ## Deploy (Render, free static site)
+
+**Live:** https://curious-byte-intelligence-lab.onrender.com
 `render.yaml` is a Blueprint: `type: web`, `runtime: static`, `rootDir: public`, no environment variables.
 In Render: **New → Blueprint →** pick `CuriousByteStudios/curious-byte-intelligence-lab`, branch `main`, apply.
 (Manual alternative: New → Static Site → this repo → Root Directory `public`, Build Command

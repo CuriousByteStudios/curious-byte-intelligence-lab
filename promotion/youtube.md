@@ -12,7 +12,7 @@ It got 42 of 43. Its one miss is the strangest answer in the video: it said "imp
 ended "Therefore the goal is actually achievable."
 
 🔔 Subscribe for more experiments: https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1
-🧪 Can you beat ChatGPT? Try every test yourself (free, no sign-up): ⟦LAB_URL⟧
+🧪 Can you beat ChatGPT? Try every test yourself (free, no sign-up): https://curious-byte-intelligence-lab.onrender.com
 💻 Code, data and every recorded answer: https://github.com/CuriousByteStudios/curious-byte-intelligence-lab
 
 What we tested: the model OpenAI calls `chat-latest`, through the OpenAI API, on 4 December 2026. That's the
@@ -40,5 +40,5 @@ Byte and Logic are hand-drawn virtual hosts. Not affiliated with OpenAI.
 
 ## Pinned comment
 Our scoreboard: 42/43 for ChatGPT. 🧪 Now it's your turn. The jugs, Bytish, the grids, the trick questions and the
-maze are all playable here: ⟦LAB_URL⟧. No sign-up, and no AI runs on the page.
+maze are all playable here: https://curious-byte-intelligence-lab.onrender.com. No sign-up, and no AI runs on the page.
 Which test should we make harder next? 👇

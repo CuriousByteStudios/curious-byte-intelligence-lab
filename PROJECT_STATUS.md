@@ -6,7 +6,7 @@ Scores: Memorization 9/10 · Bytish 10/10 · Patterns 10/10 · Confidence 10/10 
 Every response was read in an audit; there were no grade overrides (`datasets/confidence_audit.json`).
 
 ## ✅ Resolved: GitHub access
-Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the next step (see README → Deploy).
+Pushed to `main` as CuriousByteStudios on 2026-12-04. Deployed on Render 2026-12-04 via Blueprint: **https://curious-byte-intelligence-lab.onrender.com**.
 
 ## Done ✅
 | Area | Deliverable |
@@ -17,11 +17,11 @@ Pushed to `main` as CuriousByteStudios on 2026-12-04. Render deployment is the n
 | Deploy config | `render.yaml` (static, `rootDir: public`, no env vars, security headers). Verified against Render's Blueprint spec. |
 | Tests | `tests/test_research.py`: 37 tests pass. `tests/test_site.py`: 7 Playwright tests pass, including the **mandatory API-independence test** (key removed from the environment, all 5 modules completed, only 127.0.0.1 requests, no SDK/key prompt, no console errors) on real data and on fixtures; missing-data handling; responsive at 4 viewports; recording mode; links. All 6 external links resolve (Medium answers bots with 403; treated as bot-walled). `tests/secret_scan.py` is clean. |
 | Production | Main episode: `curious-byte/episodes/episode-007-intelligence-lab/renders/intelligence_ep007.mp4` (1920×1080, 6:08). Narration comes from the audited results; visuals are captures of the lab replaying real data; evidence is in that folder's `research.md`. 3 vertical Shorts: `curious-byte/shorts/ep007-{said-impossible,bytish,rock}/renders/` (1080×1920, 26–32 s). Captions `production/intelligence_ep007.srt`, chapters `production/chapters.txt`, final `production/script.md` + `production/storyboard.md`, 3 thumbnails in `production/thumbnails/`. Video files stay out of git (size). |
-| Promotion | `promotion/`: YouTube title/description/chapters/tags + pinned comment, 3 Instagram captions, Medium article, Blogger HTML, DEV article. Placeholders `⟦EPISODE_URL⟧` / `⟦LAB_URL⟧` stay until those URLs exist. **Nothing has been published.** |
+| Promotion | `promotion/`: YouTube title/description/chapters/tags + pinned comment, 3 Instagram captions, Medium article, Blogger HTML, DEV article. The lab URL is filled in; `⟦EPISODE_URL⟧` stays a placeholder until the video is published. **Nothing has been published.** |
 
 ## Remaining (needs the owner)
-1. **Render:** Dashboard → New → Blueprint → this repo → Apply (static site from `public/`, no env vars). Then: `env -u OPENAI_API_KEY python3 tests/live_check.py https://<site>.onrender.com`.
-2. Replace `⟦LAB_URL⟧` in `promotion/` once Render gives the URL. After the video is published, set `⟦EPISODE_URL⟧` and `CONFIG.EPISODE_URL` in `public/app.js`.
+1. ✅ **Render** live at https://curious-byte-intelligence-lab.onrender.com (Blueprint, auto-deploy on commit, no env vars). Live check passed 2026-12-04 with no API key: real data, CSP header, only same-origin requests, no console errors; research/ and render.yaml return 404.
+2. After the video is published, set `⟦EPISODE_URL⟧` and `CONFIG.EPISODE_URL` in `public/app.js`.
 3. Upload the video, Shorts, SRT and thumbnail; publish the articles. (Publishing was not authorized for automation.)
 4. Optional: revoke the temporary API key `curious-byte-temp` (it expires 2026-12-05; no further API calls are needed).
 
