@@ -17,12 +17,12 @@ Pushed to `main` as CuriousByteStudios on 2026-12-04. Deployed on Render 2026-12
 | Deploy config | `render.yaml` (static, `rootDir: public`, no env vars, security headers). Verified against Render's Blueprint spec. |
 | Tests | `tests/test_research.py`: 37 tests pass. `tests/test_site.py`: 7 Playwright tests pass, including the **mandatory API-independence test** (key removed from the environment, all 5 modules completed, only 127.0.0.1 requests, no SDK/key prompt, no console errors) on real data and on fixtures; missing-data handling; responsive at 4 viewports; recording mode; links. All 6 external links resolve (Medium answers bots with 403; treated as bot-walled). `tests/secret_scan.py` is clean. |
 | Production | Main episode: `curious-byte/episodes/episode-007-intelligence-lab/renders/intelligence_ep007.mp4` (1920×1080, 6:08). Narration comes from the audited results; visuals are captures of the lab replaying real data; evidence is in that folder's `research.md`. 3 vertical Shorts: `curious-byte/shorts/ep007-{said-impossible,bytish,rock}/renders/` (1080×1920, 26–32 s). Captions `production/intelligence_ep007.srt`, chapters `production/chapters.txt`, final `production/script.md` + `production/storyboard.md`, 3 thumbnails in `production/thumbnails/`. Video files stay out of git (size). |
-| Promotion | `promotion/`: YouTube title/description/chapters/tags + pinned comment, 3 Instagram captions, Medium article, Blogger HTML, DEV article. The lab URL is filled in; `⟦EPISODE_URL⟧` stays a placeholder until the video is published. **Nothing has been published.** |
+| Promotion | `promotion/`: YouTube title/description/chapters/tags + pinned comment, 3 Instagram captions, Medium article, Blogger HTML, DEV article. Lab and episode URLs are filled in. YouTube upload is done (see below); the articles and social posts have **not** been published. |
 
 ## Remaining (needs the owner)
 1. ✅ **Render** live at https://curious-byte-intelligence-lab.onrender.com (Blueprint, auto-deploy on commit, no env vars). Live check passed 2026-12-04 with no API key: real data, CSP header, only same-origin requests, no console errors; research/ and render.yaml return 404.
-2. After the video is published, set `⟦EPISODE_URL⟧` and `CONFIG.EPISODE_URL` in `public/app.js`.
-3. Upload the video, Shorts, SRT and thumbnail; publish the articles. (Publishing was not authorized for automation.)
+2. ✅ **YouTube** published 2026-12-04 with the owner's approval. Episode: https://youtu.be/SoO1sipveGI (English SRT, chapters, thumbnail). Shorts, each with the episode as Related video: https://youtube.com/shorts/qvyb4zCYs_k (said impossible), https://youtube.com/shorts/ccHGhfevkn8 (Bytish), https://youtube.com/shorts/gvG0NJAxPMw (rock). `CONFIG.EPISODE_URL` and the promotion files are set.
+3. Still open for the owner: pin the comment from `promotion/youtube.md`; publish the Medium/Blogger/DEV articles and the Instagram posts (not authorized for automation).
 4. Optional: revoke the temporary API key `curious-byte-temp` (it expires 2026-12-05; no further API calls are needed).
 
 ## Cost report

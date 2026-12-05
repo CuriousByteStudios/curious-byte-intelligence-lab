@@ -5,7 +5,7 @@
 "use strict";
 
 const CONFIG = {
-  EPISODE_URL: null,                      // set after the episode is published — never invented
+  EPISODE_URL: "https://youtu.be/SoO1sipveGI",  // published 4 Dec 2026
   DATA_DIR: "data/",
 };
 const Q = new URLSearchParams(location.search);

@@ -7,7 +7,7 @@ canonical_url: ⟦BLOGGER_URL_OR_REMOVE⟧
 
 We wanted to ask whether ChatGPT is "intelligent" without settling it by opinion. So we built five small
 experiments where **code, not a human, decides what's correct**, ran them once against the OpenAI API, and
-published every recorded answer in a static site anyone can replay. Video: ⟦EPISODE_URL⟧ · Lab: https://curious-byte-intelligence-lab.onrender.com ·
+published every recorded answer in a static site anyone can replay. Video: https://youtu.be/SoO1sipveGI · Lab: https://curious-byte-intelligence-lab.onrender.com ·
 Code: https://github.com/CuriousByteStudios/curious-byte-intelligence-lab
 
 ## Design rules

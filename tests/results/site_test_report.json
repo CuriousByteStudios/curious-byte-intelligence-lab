@@ -30,14 +30,15 @@
   "key_in_env": false
  },
  "links": {
-  "internal": 14,
+  "internal": 13,
   "external": [
    "https://curiousbytestudios.blogspot.com/",
    "https://github.com/CuriousByteStudios/curious-byte-intelligence-lab",
    "https://medium.com/@studio.curiousbyte",
    "https://www.instagram.com/curiousbytestudios/",
    "https://www.youtube.com/@CuriousByteStudios",
-   "https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1"
+   "https://www.youtube.com/@CuriousByteStudios?sub_confirmation=1",
+   "https://youtu.be/SoO1sipveGI"
   ]
  },
  "missing_data": "ok",

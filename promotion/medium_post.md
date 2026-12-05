@@ -5,7 +5,7 @@
 ChatGPT can solve problems most of us can't. Does that make it intelligent? A calculator beats us at
 multiplication too. So we skipped the arguing and ran an experiment.
 
-▶️ **Watch the experiment:** ⟦EPISODE_URL⟧
+▶️ **Watch the experiment:** https://youtu.be/SoO1sipveGI
 
 ## Meet Byte and Logic
 Byte is the curious one ("It's intelligent!"). Logic is the engineer ("Let's test it."). They're our hand-drawn
