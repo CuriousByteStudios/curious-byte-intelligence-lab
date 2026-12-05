@@ -22,7 +22,7 @@ Pushed to `main` as CuriousByteStudios on 2026-12-04. Deployed on Render 2026-12
 ## Remaining (needs the owner)
 1. ✅ **Render** live at https://curious-byte-intelligence-lab.onrender.com (Blueprint, auto-deploy on commit, no env vars). Live check passed 2026-12-04 with no API key: real data, CSP header, only same-origin requests, no console errors; research/ and render.yaml return 404.
 2. ✅ **YouTube** published 2026-12-04 with the owner's approval. Episode: https://youtu.be/SoO1sipveGI (English SRT, chapters, thumbnail). Shorts, each with the episode as Related video: https://youtube.com/shorts/qvyb4zCYs_k (said impossible), https://youtube.com/shorts/ccHGhfevkn8 (Bytish), https://youtube.com/shorts/gvG0NJAxPMw (rock). `CONFIG.EPISODE_URL` and the promotion files are set.
-3. Still open for the owner: pin the comment from `promotion/youtube.md`; publish the Medium/Blogger/DEV articles and the Instagram posts (not authorized for automation).
+3. ✅ Pinned comment posted on the episode (2026-12-04). Still open for the owner: publish the Medium/Blogger/DEV articles and the Instagram posts (not authorized for automation).
 4. Optional: revoke the temporary API key `curious-byte-temp` (it expires 2026-12-05; no further API calls are needed).
 
 ## Cost report
